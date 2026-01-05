@@ -1,0 +1,644 @@
+---
+title: "ISYE-6414 Project R Code"
+output: html_document
+date: "2025-07-20"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+
+## Merging Tables Code - Merged Multiple Data Tables from CollegeScorecard, SHED, and IPEDS
+
+
+    
+
+
+```{R}
+library("dplyr")
+```
+
+
+```{R}
+process_shed_data <- function(df) {
+  df %>%
+    dplyr::select(
+      YEAR,
+      state_of_residence = ppstaten,
+      have_student_loan_debt = SL1,
+      #loan_amount = SL3,
+      loan_monthly_payment = SL4,
+      #loan_impact = X12_g,
+      behind_on_loan_payments = SL6,
+      #income_category = inc_4cat_50k,
+      #education_level = educ_4cat,
+      race = ppethm,
+      gender = ppgender,
+      race_combined = ppracem,
+      age_category = ppagecat,
+      #marital_status = ppmarit5,
+      #employment_status = ppemploy
+    ) %>%
+    dplyr::filter(
+      have_student_loan_debt == "Yes",
+      #loan_impact != "",
+      loan_monthly_payment != ""
+    ) %>%
+    dplyr::mutate(state_of_residence = toupper(state_of_residence))
+}
+
+```
+
+
+```{R}
+setwd("C:/Users/Z/Desktop/Evening MBA Program/Summer 2025 - OMSA/ISYE 6414 - Reg/Project/Project-Student Loan Debt")
+
+collegeScoreCard23_24 <- read.csv('./CollegeScoreCard/MERGED2023_24_PP.csv') 
+collegeScoreCard23_24$YEAR = "2023"
+
+collegeScoreCard22_23 <- read.csv('./CollegeScoreCard/MERGED2022_23_PP.csv') 
+collegeScoreCard22_23$YEAR = "2022"
+
+collegeScoreCard21_22 <- read.csv('./CollegeScoreCard/MERGED2021_22_PP.csv')
+collegeScoreCard21_22$YEAR = "2021"
+
+collegeScoreCard20_21 <- read.csv('./CollegeScoreCard/MERGED2020_21_PP.csv') 
+collegeScoreCard20_21$YEAR = "2020"
+
+collegeScoreCard19_20 <- read.csv('./CollegeScoreCard/MERGED2019_20_PP.csv')
+collegeScoreCard19_20$YEAR = "2019"
+
+collegeScoreCard18_19 <- read.csv('./CollegeScoreCard/MERGED2018_19_PP.csv') 
+collegeScoreCard18_19$YEAR = "2018"
+
+collegeScoreCard17_18 <- read.csv('./CollegeScoreCard/MERGED2017_18_PP.csv') 
+collegeScoreCard17_18$YEAR = "2017"
+
+collegeScoreCard16_17 <- read.csv('./CollegeScoreCard/MERGED2016_17_PP.csv') 
+collegeScoreCard16_17$YEAR = "2016"
+
+collegeScoreCard_all_years <- bind_rows(
+  collegeScoreCard23_24,
+  collegeScoreCard22_23,
+  collegeScoreCard21_22,
+  collegeScoreCard20_21,
+  collegeScoreCard19_20,
+  collegeScoreCard18_19,
+  collegeScoreCard17_18,
+  collegeScoreCard16_17
+)
+```
+
+
+```{R}
+collegeScoreCard_all_years <- collegeScoreCard_all_years[,c("YEAR","UNITID","OPEID","INSTNM","HBCU","CITY","STABBR",
+                       "TUITIONFEE_IN","TUITIONFEE_OUT",
+                       "ZIP","GRAD_DEBT_MDN_SUPP","PCTPELL_DCS_POOLED_SUPP",
+                       "MD_EARN_WNE_P10", "ADM_RATE","MD_FAMINC","PCTPELL",
+                       "UGDS_WHITE","UGDS_BLACK","UGDS_HISP",
+                       "UGDS_ASIAN","UGDS_AIAN","UGDS_NHPI",
+                       "UGDS_2MOR","UGDS_NRA","UGDS_UNKN",
+                       "IRPS_WHITE","IRPS_BLACK","IRPS_HISP",
+                       "IRPS_ASIAN","IRPS_AIAN","IRPS_NHPI",
+                       "IRPS_2MOR","IRPS_NRA","IRPS_UNKN")]
+
+```
+
+
+```{R}
+collegeScoreCard_all_years <- collegeScoreCard_all_years %>%
+  rename(UnitID = UNITID)
+
+```
+
+
+```{R}
+collegeScoreCard_all_years
+```
+
+
+```{R}
+# Read the dataset
+setwd("C:/Users/Z/Desktop/Evening MBA Program/Summer 2025 - OMSA/ISYE 6414 - Reg/Project/Project-Student Loan Debt")
+shed24 <- read.csv("./SHED/public2024.csv")
+shed24$YEAR <- "2024"
+
+shed23 <- read.csv("./SHED/public2023.csv")
+shed23$YEAR <- "2023"
+
+shed22 <- read.csv("./SHED/public2022.csv")
+shed22$YEAR <- "2022"
+
+shed21 <- read.csv("./SHED/public2021.csv")
+shed21$YEAR <- "2021"
+
+shed20 <- read.csv("./SHED/public2020.csv")
+shed20$YEAR <- "2020"
+
+shed19 <- read.csv("./SHED/public2019.csv")
+shed19$YEAR <- "2019"
+
+shed18 <- read.csv("./SHED/public2018.csv")
+shed18$YEAR <- "2018"
+
+shed17 <- read.csv("./SHED/public2017.csv")
+shed17$YEAR <- "2017"
+
+shed16 <- read.csv("./SHED/public2016.csv")
+shed16$YEAR <- "2016"
+
+# Process
+shed24_filtered <- process_shed_data(shed24)
+shed23_filtered <- process_shed_data(shed23)
+shed22_filtered <- process_shed_data(shed22)
+shed21_filtered <- process_shed_data(shed21)
+shed20_filtered <- process_shed_data(shed20)
+shed19_filtered <- process_shed_data(shed19)
+shed18_filtered <- process_shed_data(shed18)
+shed17_filtered <- process_shed_data(shed17)
+shed16_filtered <- process_shed_data(shed16)
+
+# Combine 
+shed_all_years <- bind_rows(
+  shed24_filtered,
+  shed23_filtered,
+  shed22_filtered,
+  shed21_filtered,
+  shed20_filtered,
+  shed19_filtered,
+  shed18_filtered,
+  shed17_filtered,
+  shed16_filtered
+)
+
+```
+
+
+```{R}
+# Aggregate to avoid duplicates when joining
+
+# Map loan_monthly_payment to numeric midpoint
+payment_mapping <- c(
+  "$1 to $99" = 50,
+  "$100 to $199" = 150,
+  "$200 to $299" = 250,
+  "$300 to $399" = 350,
+  "$400 to $499" = 450,
+  "$500 to $999" = 750,
+  "$1,000 or above" = 1000
+)
+
+shed_all_years$payment_num <- payment_mapping[shed_all_years$loan_monthly_payment]
+
+# Aggregate survey data by state
+shed_all_years_agg <- shed_all_years %>%
+  group_by(YEAR, state_of_residence) %>%
+  summarise(
+    avg_monthly_payment = mean(payment_num, na.rm = TRUE),
+    pct_behind_on_loans = mean(behind_on_loan_payments == "Yes", na.rm = TRUE),
+    survey_count = n(),
+    .groups = "drop"
+  )
+```
+
+
+```{R}
+shed_all_years_agg
+```
+
+
+```{R}
+setwd("C:/Users/Z/Desktop/Evening MBA Program/Summer 2025 - OMSA/ISYE 6414 - Reg/Project/Project-Student Loan Debt")
+ipeds_df <- read.csv('./IPEDS/Transposed_Pivoted_Data_7-17-2025.csv',
+                     stringsAsFactors = FALSE, 
+                     check.names = FALSE,
+                     na.strings = c("", "NA"))
+
+# Identify likely metric columns
+metric_cols <- setdiff(names(ipeds_df), c("UnitID", "Institution Name", "YEAR"))
+
+# Convert all metric columns to numeric
+ipeds_df[metric_cols] <- lapply(ipeds_df[metric_cols], function(x) as.numeric(as.character(x)))
+
+# Replace NA values in those columns with 0
+ipeds_df[metric_cols] <- lapply(ipeds_df[metric_cols], function(x) ifelse(is.na(x), 0, x))
+
+# Keep rows where all metric columns are not NA
+ipeds_df_clean <- ipeds_df[complete.cases(ipeds_df[, metric_cols]), ]
+```
+
+
+```{R}
+# Change year value
+ipeds_df_clean$YEAR <- sub("-.*", "", ipeds_df_clean$YEAR)
+```
+
+
+```{R}
+ipeds_df_clean
+```
+
+Merge data sources
+
+
+```{R}
+collegeScoreCard_all_years[collegeScoreCard_all_years == ""] <- NA
+ipeds_df_clean[ipeds_df_clean == ""] <- NA
+shed_all_years[shed_all_years == ""] <- NA
+
+# left joins using YEAR and UnitID
+merged_df <- collegeScoreCard_all_years %>%
+  left_join(ipeds_df_clean, by = c("YEAR", "UnitID")) 
+
+final_merged <- merged_df %>%
+  left_join(shed_all_years_agg, by = c("YEAR", "STABBR" = "state_of_residence"))
+
+# Replace NA in numeric columns with 0
+numeric_cols <- sapply(merged_df, is.numeric)
+merged_df[numeric_cols] <- lapply(merged_df[numeric_cols], function(x) ifelse(is.na(x), 0, x))
+
+```
+
+
+```{R}
+final_merged
+```
+
+##Analysis - Model Training and Selection
+
+
+```{r}
+analysis_df <- final_merged[, c(8, 9, 11, 13, 15, 17:25)]
+
+clean_df <- analysis_df[!is.na(analysis_df$GRAD_DEBT_MDN_SUPP), ]
+clean_df$MD_EARN_WNE_P10[is.na(clean_df$MD_EARN_WNE_P10)] <- 0
+clean_df$MD_FAMINC[is.na(clean_df$MD_FAMINC)] <- 0
+
+clean_df$GRAD_DEBT_MDN_SUPP[clean_df$GRAD_DEBT_MDN_SUPP == "PS"] <- NA
+clean_na <- na.omit(clean_df)
+clean_na$MD_FAMINC <- as.numeric(as.character(clean_na$MD_FAMINC))
+clean_na$GRAD_DEBT_MDN_SUPP <- as.numeric(as.character(clean_na$GRAD_DEBT_MDN_SUPP))
+
+
+set.seed(100)
+clean_na <- clean_na[, c(3, 1, 2, 4:ncol(clean_na))]
+testRows = sample(nrow(clean_na),0.2*nrow(clean_na))
+test_data = clean_na[testRows, ]
+train_data = clean_na[-testRows, ]
+
+full_model <- lm(GRAD_DEBT_MDN_SUPP ~ ., data = train_data)
+summary(full_model)
+
+null_model <- lm(GRAD_DEBT_MDN_SUPP ~ 1, data = train_data)
+
+
+###Stepwise Forward, Backward, and Both
+stepwise_forward <- step(null_model, 
+                         scope = list(lower = null_model, upper = full_model), 
+                         direction = "forward", 
+                         trace = FALSE)
+summary(stepwise_forward)
+
+stepwise_backward <- step(full_model, direction = "backward", trace=FALSE)
+summary(stepwise_backward)
+
+
+stepwise_forward_backward <- step(null_model, 
+                                  scope = list(lower = null_model, upper = full_model),
+                                  direction = "both", trace=FALSE)
+summary(stepwise_forward_backward)
+
+anova(stepwise_forward_backward, full_model, test = "Chisq")
+
+
+###Ridge Regression
+library(glmnet)
+
+#select predictors for matrix (exclude response variable)
+x = model.matrix(GRAD_DEBT_MDN_SUPP ~ ., train_data)[,-1]
+y_train <- as.numeric(as.character(train_data$GRAD_DEBT_MDN_SUPP))
+
+#fit model, perform 10 fold CV, extract optimal lambda
+cv_ridge_model = cv.glmnet(x, y_train, alpha=0, nfolds=10)
+
+ridge_model = glmnet(x, train_data$GRAD_DEBT_MDN_SUPP, alpha = 0, nlambda = 100)
+
+# Extract coefficients at the optimal lambda:
+coef(ridge_model, s=cv_ridge_model$lambda.min)
+
+plot(ridge_model, xvar = "lambda", label = TRUE, lwd = 2)
+title("Ridge Regression")
+abline(v=log(cv_ridge_model$lambda.min),col='red',lty = 2,lwd=2)
+
+
+###Group Lasso
+library(gglasso)
+x_group <- model.matrix(GRAD_DEBT_MDN_SUPP ~ ., train_data)[, -1]
+y_group <- train_data$GRAD_DEBT_MDN_SUPP
+
+groups=c(1,1,2,2,3,3,3,3,3,3,3,3,3)
+cv_group_lasso_model <- cv.gglasso(x_group, 
+                                   y_group, 
+                                   group=groups,
+                                   loss="ls",
+                                   nfolds=10)
+
+group_lasso_model = gglasso(x_group, 
+                            y_group, 
+                            nlambda = 100,
+                            group = groups, 
+                            loss="ls")
+
+coef(group_lasso_model, s=cv_group_lasso_model$lambda.min)
+plot(group_lasso_model, xvar="lambda", lwd=2)
+title("Group Lasso")
+abline(v=log(cv_group_lasso_model$lambda.min), col='black', lty=2, lwd=2)
+
+###Lasso
+x_lasso <- model.matrix(GRAD_DEBT_MDN_SUPP ~ ., train_data)[, -1]
+
+# Convert factor to numeric
+y_lasso <- train_data$GRAD_DEBT_MDN_SUPP  
+
+# Perform Lasso with cross-validation to find the optimal lambda perform 10 fold cv
+cv_lasso_model <- cv.glmnet(x_lasso, y_lasso, alpha = 1, nfolds = 10)
+
+# Optimal lambda from cross-validation
+lasso_lambda <- cv_lasso_model$lambda.min
+lasso_model <- glmnet(x_lasso, y_lasso, alpha = 1, nlambda = 100)
+coef(lasso_model, s = cv_lasso_model$lambda.min)
+plot(lasso_model, xvar = "lambda", label = TRUE)
+title("Lasso/Elastic Net")
+abline(v = log(cv_lasso_model$lambda.min), col = "red", lty = 2, lwd = 2)
+
+
+###Elastic Net
+cv_elastic_net_model <- cv.glmnet(x_lasso, y_lasso, alpha = 0.5, nfolds = 10)
+
+# Optimal lambda from cross-validation
+elastic_net_lambda <- cv_elastic_net_model$lambda.min
+elastic_net_model <- glmnet(x_lasso, y_lasso, alpha = 0.5, nlambda = 100)
+coef(elastic_net_model, s = cv_elastic_net_model$lambda.min)
+plot(elastic_net_model, xvar = "lambda", label = TRUE)
+title("Lasso/Elastic Net")
+abline(v = log(cv_elastic_net_model$lambda.min), col = "red", lty = 2, lwd = 2)
+
+
+###PCA
+library(car)
+vif(full_model)
+max(10, 1/(1-summary(full_model)$r.squared))
+#Race groups have high VIF score, meaning that there is multi-collinearity within the race groups
+race_vars <- clean_na[, 6:14]
+
+# Perform PCA
+pca_result <- prcomp(race_vars, scale. = TRUE)
+
+# Summary of PCA (variance explained)
+summary(pca_result)
+
+# Scree plot to visualize variance explained by each component
+plot(pca_result, type = "l", main = "Scree Plot of Principal Components")
+pca_scores <- pca_result$x
+race_pcs <- pca_scores[, 1:3]
+pca_result$rotation
+
+# Rename columns for clarity
+colnames(race_pcs) <- c("WhiteVsOther", "Black/HispanicVsOther", "BlackVsHispanic")
+
+# Combine with clean_na after removing original race variables
+clean_pca <- cbind(clean_na[, -c(5:13)], race_pcs)
+testRows_pca = sample(nrow(clean_pca),0.2*nrow(clean_pca))
+test_pca_data = clean_pca[testRows_pca, ]
+train_pca_data = clean_pca[-testRows_pca, ]
+
+pca_model <- lm(GRAD_DEBT_MDN_SUPP ~ ., data = train_pca_data)
+summary(pca_model)
+vif(pca_model)
+
+
+###Interaction Terms
+interaction_model <- lm(GRAD_DEBT_MDN_SUPP ~ TUITIONFEE_IN*TUITIONFEE_OUT+MD_EARN_WNE_P10+MD_FAMINC+
+                          UGDS_WHITE*UGDS_BLACK*UGDS_HISP+UGDS_ASIAN+UGDS_AIAN+UGDS_NHPI+UGDS_2MOR+
+                          UGDS_NRA+UGDS_UNKN, data = train_data)
+summary(interaction_model)
+vif(interaction_model)
+
+
+###Predict
+predict_full_model = predict(full_model, newdata = test_data, type='response')
+
+predict_stepwise_forward=predict(stepwise_forward, newdata = test_data, type='response')
+predict_stepwise_backward=predict(stepwise_backward, newdata = test_data, type='response')
+predict_stepwise_both=predict(stepwise_forward_backward, newdata = test_data, type='response')
+
+test_x=model.matrix(GRAD_DEBT_MDN_SUPP ~ ., test_data)[, -1]
+predict_ridge = predict(ridge_model, newx = test_x, s = cv_ridge_model$lambda.min, type = "response")
+colnames(predict_ridge) <- "Ridge"
+predict_group <- predict(group_lasso_model, test_x, s = cv_group_lasso_model$lambda.min, type = "link")
+predict_lasso <- predict(lasso_model, newx = test_x, s = lasso_lambda, type = "response")
+colnames(predict_lasso) <- "Lasso"
+predict_elastic_net <- predict(elastic_net_model, newx = test_x, s = elastic_net_lambda, type = "response")
+colnames(predict_elastic_net) <- "ElasticNet"
+predict_pca <- predict(pca_model, newdata = test_pca_data, type='response')
+predict_interaction <- predict(interaction_model, newdata = test_data, type='response')
+
+mspe <- data.frame(
+  Model = c("Full Model", "Stepwise Forward", "Stepwise Backward", "Stepwise Both",
+            "Ridge", "Group Lasso", "Lasso", "Elastic Net", "PCA", "Interaction"),
+  MSPE = c(
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_full_model)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_stepwise_forward)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_stepwise_backward)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_stepwise_both)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_ridge)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_group)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_lasso)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_elastic_net)^2),
+    mean((test_pca_data$GRAD_DEBT_MDN_SUPP - predict_pca)^2),
+    mean((test_data$GRAD_DEBT_MDN_SUPP - predict_interaction)^2)
+  )
+)
+mspe
+
+#############################Data Explanatory##################################
+analysis_eda <- final_merged[, c(3, 4, 8, 9, 11, 13, 15, 17:25)]
+
+analysis_eda$GRAD_DEBT_MDN_SUPP <- as.numeric(analysis_eda$GRAD_DEBT_MDN_SUPP)
+analysis_eda$MD_EARN_WNE_P10 <- as.numeric(analysis_eda$MD_EARN_WNE_P10)
+analysis_eda$MD_FAMINC <- as.numeric(analysis_eda$MD_FAMINC)
+
+consolidated_df <- analysis_eda %>%
+  group_by(INSTNM) %>%
+  summarise(OPEID = first(OPEID), across(where(is.numeric), ~ mean(.x, na.rm = TRUE)))
+
+# Pt 1: Scatterplot
+plot(consolidated_df$GRAD_DEBT_MDN_SUPP, consolidated_df$MD_EARN_WNE_P10, 
+     xlab = "Median Debt (USD)", ylab = "Median Earnings (USD)",
+     main = "Debt vs Earning", col = "blue")
+
+
+plot(consolidated_df$GRAD_DEBT_MDN_SUPP, consolidated_df$MD_FAMINC, 
+     xlab = "Median Debt (USD)", ylab = "Median Family Income (USD)",
+     main = "Debt vs Family Income", col = "blue")
+
+plot(consolidated_df$MD_EARN_WNE_P10, consolidated_df$MD_FAMINC, 
+     xlab = "Median Earnings (USD)", ylab = "Median Family Income (USD)",
+     main = "Earnings vs Family Income", col = "blue")
+
+# Pt 2: Histogram
+library(ggplot2)
+library(tidyr)
+
+clean_debt <- consolidated_df[grepl("^[0-9.]+$", consolidated_df$GRAD_DEBT_MDN_SUPP), ]
+avg_debt <- mean(clean_debt$GRAD_DEBT_MDN_SUPP)
+plot21 <- ggplot(consolidated_df, aes(x = GRAD_DEBT_MDN_SUPP)) +
+  geom_histogram(binwidth = 1000, fill = "steelblue", color = "white") +
+  geom_vline(aes(xintercept = mean(avg_debt)), color = "red", linetype = "dashed", size = 0.7) +
+  labs(title = "Histogram of Median Debt When Completed",
+       x = "Median Debt (USD)",
+       y = "Frequency") +
+  theme_minimal()
+
+plot21
+
+clean_earning <- consolidated_df[grepl("^[0-9.]+$", consolidated_df$MD_EARN_WNE_P10), ]
+avg_earning <- mean(clean_earning$MD_EARN_WNE_P10)
+plot22 <- ggplot(consolidated_df, aes(x = MD_EARN_WNE_P10)) +
+  geom_histogram(binwidth = 1000, fill = "steelblue", color = "white") +
+  geom_vline(aes(xintercept = avg_earning), color = "red", linetype = "dashed", size = 0.7) +
+  labs(title = "Histogram of Median Earning 10 yrs After Entry",
+       x = "Median Earning (USD)",
+       y = "Frequency") +
+  theme_minimal()
+
+plot22
+
+clean_family_income <- consolidated_df[grepl("^[0-9.]+$", consolidated_df$MD_FAMINC), ]
+avg_family_income <- mean(clean_family_income$MD_FAMINC)
+plot23 <- ggplot(consolidated_df, aes(x = MD_FAMINC)) +
+  geom_histogram(binwidth = 1000, fill = "steelblue", color = "white") +
+  geom_vline(aes(xintercept = avg_family_income), color = "red", linetype = "dashed", size = 0.7) +
+  labs(title = "Histogram of Median Family Income Before Entry",
+       x = "Median Family Income (USD)",
+       y = "Frequency") +
+  theme_minimal()
+
+plot23
+
+# Pt 3: Stacked barplot
+percentiles <- quantile(clean_debt$GRAD_DEBT_MDN_SUPP, probs = c(0.10, 0.25, 0.50, 0.75, 0.90))
+
+consolidated_df$debt_quantile <- cut(
+  consolidated_df$GRAD_DEBT_MDN_SUPP,
+  breaks = c(-Inf, percentiles[1], percentiles[2], percentiles[3], percentiles[4], percentiles[5], Inf),
+  labels = c("debt10", "debt25", "debt50", "debt75", "debt90", "debt++"),
+  right = TRUE,
+  include.lowest = TRUE)
+
+consolidated_df$earning_quantile <- cut(
+  consolidated_df$MD_EARN_WNE_P10,
+  breaks = c(-Inf, percentiles[1], percentiles[2], percentiles[3], percentiles[4], percentiles[5], Inf),
+  labels = c("earning10", "earning25", "earning50", "earning75", "earning90", "earning++"),
+  right = TRUE,
+  include.lowest = TRUE)
+
+consolidated_df$family_income_quantile <- cut(
+  consolidated_df$MD_FAMINC,
+  breaks = c(-Inf, percentiles[1], percentiles[2], percentiles[3], percentiles[4], percentiles[5], Inf),
+  labels = c("family10", "family25", "family50", "family75", "family90", "family++"),
+  right = TRUE,
+  include.lowest = TRUE)
+
+ugds_cols <- c("UGDS_WHITE", "UGDS_BLACK", "UGDS_HISP", "UGDS_ASIAN",
+               "UGDS_AIAN", "UGDS_NHPI", "UGDS_2MOR", "UGDS_NRA", "UGDS_UNKN")
+
+debt_filtered <- consolidated_df %>%
+  filter(!is.na(debt_quantile)) %>%
+  filter(rowSums(is.na(select(., all_of(ugds_cols)))) == 0)
+
+debt_long <- debt_filtered %>%
+  select(debt_quantile, all_of(ugds_cols)) %>%
+  pivot_longer(cols = all_of(ugds_cols), names_to = "UGDS_group", values_to = "proportion")
+
+debt_summary <- debt_long %>%
+  group_by(debt_quantile, UGDS_group) %>%
+  summarise(avg_prop = mean(proportion, na.rm = TRUE), .groups = "drop")
+
+plot31 <- ggplot(debt_summary, aes(x = debt_quantile, y = avg_prop, fill = UGDS_group)) +
+  geom_bar(stat = "identity") +
+  labs(title = "UGDS Proportions by Graduate Debt Quantile",
+       x = "Graduate Debt Quantile",
+       y = "Average Proportion") +
+  scale_fill_brewer(palette = "Set3") +
+  theme_minimal()
+
+plot31
+
+earning_filtered <- consolidated_df %>%
+  filter(!is.na(earning_quantile)) %>%
+  filter(rowSums(is.na(select(., all_of(ugds_cols)))) == 0)
+
+earning_long <- earning_filtered %>%
+  select(earning_quantile, all_of(ugds_cols)) %>%
+  pivot_longer(cols = all_of(ugds_cols), names_to = "UGDS_group", values_to = "proportion")
+
+earning_summary <- earning_long %>%
+  group_by(earning_quantile, UGDS_group) %>%
+  summarise(avg_prop = mean(proportion, na.rm = TRUE), .groups = "drop")
+
+plot32 <- ggplot(earning_summary, aes(x = earning_quantile, y = avg_prop, fill = UGDS_group)) +
+  geom_bar(stat = "identity") +
+  labs(title = "UGDS Proportions by Graduate Earning Quantile",
+       x = "Graduate Earning Quantile",
+       y = "Average Proportion") +
+  scale_fill_brewer(palette = "Set3") +
+  theme_minimal()
+
+plot32
+
+family_income_filtered <- consolidated_df %>%
+  filter(!is.na(family_income_quantile)) %>%
+  filter(rowSums(is.na(select(., all_of(ugds_cols)))) == 0)
+
+family_income_long <- family_income_filtered %>%
+  select(family_income_quantile, all_of(ugds_cols)) %>%
+  pivot_longer(cols = all_of(ugds_cols), names_to = "UGDS_group", values_to = "proportion")
+
+family_income_summary <- family_income_long %>%
+  group_by(family_income_quantile, UGDS_group) %>%
+  summarise(avg_prop = mean(proportion, na.rm = TRUE), .groups = "drop")
+
+plot33 <- ggplot(family_income_summary, aes(x = family_income_quantile, y = avg_prop, fill = UGDS_group)) +
+  geom_bar(stat = "identity") +
+  labs(title = "UGDS Proportions by Family Income Quantile",
+       x = "Family Income Quantile",
+       y = "Average Proportion") +
+  scale_fill_brewer(palette = "Set3") +
+  theme_minimal()
+
+plot33
+
+inter_resid <- rstandard(interaction_model)
+
+# Plotting standardized residuals vs. fitted values
+
+plot(interaction_model$fitted.values  , inter_resid, 
+     xlab = "Fitted Values", 
+     ylab = "Standardized Residuals", 
+     main = "Standardized Residuals vs. Fitted Values",
+     pch = 19, col = "blue",
+     cex = 0.1) # Increase point size
+
+# Add a dashed line at y = 0
+abline(h = 0, lty = 2, col = "black") 
+
+lines(lowess(train_data$MD_EARN_WNE_P10, inter_resid), col = "red", lwd = 2)
+
+hist(inter_resid, col = "blue")
+qqPlot(inter_resid, envelope = 0.95)
+
+```
+
