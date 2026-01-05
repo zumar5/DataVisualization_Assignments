@@ -1,0 +1,1946 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20204.21.0217.1203                               -->
+<workbook original-version='18.1' source-build='2020.4.2 (20204.21.0217.1203)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Multiple Connections)' inline='true' name='federated.1p8jj9i1i9cped181rg070jkc8ws' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='2017_PUDB_EXPORT' name='excel-direct.19sak9s0f83qy21bx0atg1ueem20'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Z/Desktop/Evening MBA Program/Spring2021 - MBA/MGT6203-Business Analytics/Project/2017_PUDB_EXPORT.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+          <named-connection caption='2018_PUDB_EXPORT_123118' name='excel-direct.0g2l4b91vqcnof1etz2do1a8ipv5'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Z/Desktop/Evening MBA Program/Spring2021 - MBA/MGT6203-Business Analytics/Project/2018_PUDB_EXPORT_123118.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='excel-direct.19sak9s0f83qy21bx0atg1ueem20' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:CD10001:no:A1:CD10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='Year' ordinal='0' />
+            <column datatype='integer' name='Assigned ID' ordinal='1' />
+            <column datatype='string' name='Bank' ordinal='2' />
+            <column datatype='integer' name='FIPSStateCode' ordinal='3' />
+            <column datatype='integer' name='FIPSCountyCode' ordinal='4' />
+            <column datatype='integer' name='MSA' ordinal='5' />
+            <column datatype='integer' name='FeatureID' ordinal='6' />
+            <column datatype='real' name='Tract' ordinal='7' />
+            <column datatype='real' name='MinPer' ordinal='8' />
+            <column datatype='integer' name='TraMedY' ordinal='9' />
+            <column datatype='integer' name='LocMedY' ordinal='10' />
+            <column datatype='real' name='Tractrat' ordinal='11' />
+            <column datatype='integer' name='Income' ordinal='12' />
+            <column datatype='integer' name='CurAreY' ordinal='13' />
+            <column datatype='real' name='IncRat' ordinal='14' />
+            <column datatype='integer' name='UPB' ordinal='15' />
+            <column datatype='real' name='LTV' ordinal='16' />
+            <column datatype='integer' name='MortDate' ordinal='17' />
+            <column datatype='integer' name='AcquDate' ordinal='18' />
+            <column datatype='integer' name='Purpose' ordinal='19' />
+            <column datatype='integer' name='Coop' ordinal='20' />
+            <column datatype='integer' name='Product' ordinal='21' />
+            <column datatype='integer' name='FedGuar' ordinal='22' />
+            <column datatype='integer' name='Term' ordinal='23' />
+            <column datatype='integer' name='AmorTerm' ordinal='24' />
+            <column datatype='integer' name='SellType' ordinal='25' />
+            <column datatype='integer' name='NumBor' ordinal='26' />
+            <column datatype='integer' name='First' ordinal='27' />
+            <column datatype='integer' name='CICA' ordinal='28' />
+            <column datatype='integer' name='BoRace' ordinal='29' />
+            <column datatype='integer' name='CoRace' ordinal='30' />
+            <column datatype='integer' name='BoGender' ordinal='31' />
+            <column datatype='integer' name='CoGender' ordinal='32' />
+            <column datatype='integer' name='BoAge' ordinal='33' />
+            <column datatype='integer' name='CoAge' ordinal='34' />
+            <column datatype='integer' name='Occup' ordinal='35' />
+            <column datatype='integer' name='NumUnits' ordinal='36' />
+            <column datatype='integer' name='Bed1' ordinal='37' />
+            <column datatype='integer' name='Bed2' ordinal='38' />
+            <column datatype='integer' name='Bed3' ordinal='39' />
+            <column datatype='integer' name='Bed4' ordinal='40' />
+            <column datatype='integer' name='Aff1' ordinal='41' />
+            <column datatype='integer' name='Aff2' ordinal='42' />
+            <column datatype='integer' name='Aff3' ordinal='43' />
+            <column datatype='integer' name='Aff4' ordinal='44' />
+            <column datatype='integer' name='Rent1' ordinal='45' />
+            <column datatype='integer' name='Rent2' ordinal='46' />
+            <column datatype='integer' name='Rent3' ordinal='47' />
+            <column datatype='integer' name='Rent4' ordinal='48' />
+            <column datatype='integer' name='RentUt1' ordinal='49' />
+            <column datatype='integer' name='RentUt2' ordinal='50' />
+            <column datatype='integer' name='RentUt3' ordinal='51' />
+            <column datatype='integer' name='RentUt4' ordinal='52' />
+            <column datatype='integer' name='Geog' ordinal='53' />
+            <column datatype='real' name='Rate' ordinal='54' />
+            <column datatype='integer' name='Amount' ordinal='55' />
+            <column datatype='real' name='Front' ordinal='56' />
+            <column datatype='real' name='Back' ordinal='57' />
+            <column datatype='integer' name='BoCreditScor' ordinal='58' />
+            <column datatype='integer' name='CoBoCreditScor' ordinal='59' />
+            <column datatype='real' name='PMI' ordinal='60' />
+            <column datatype='integer' name='Self' ordinal='61' />
+            <column datatype='string' name='PropType' ordinal='62' />
+            <column datatype='integer' name='ArmIndex' ordinal='63' />
+            <column datatype='integer' name='ArmMarg' ordinal='64' />
+            <column datatype='date' name='PrepayP' ordinal='65' />
+            <column datatype='integer' name='BoEth' ordinal='66' />
+            <column datatype='integer' name='Race2' ordinal='67' />
+            <column datatype='integer' name='Race3' ordinal='68' />
+            <column datatype='integer' name='Race4' ordinal='69' />
+            <column datatype='integer' name='Race5' ordinal='70' />
+            <column datatype='integer' name='CoEth' ordinal='71' />
+            <column datatype='integer' name='Corace2' ordinal='72' />
+            <column datatype='integer' name='Corace3' ordinal='73' />
+            <column datatype='integer' name='Corace4' ordinal='74' />
+            <column datatype='integer' name='Corace5' ordinal='75' />
+            <column datatype='integer' name='HOEPA' ordinal='76' />
+            <column datatype='integer' name='LienStatus' ordinal='77' />
+            <column datatype='integer' name='SpcHsgGoals' ordinal='78' />
+            <column datatype='integer' name='FedFinStbltyPlan' ordinal='79' />
+            <column datatype='integer' name='AcqTyp' ordinal='80' />
+            <column datatype='integer' name='GSEREO' ordinal='81' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection='excel-direct.19sak9s0f83qy21bx0atg1ueem20' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:CD10001:no:A1:CD10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='Year' ordinal='0' />
+            <column datatype='integer' name='Assigned ID' ordinal='1' />
+            <column datatype='string' name='Bank' ordinal='2' />
+            <column datatype='integer' name='FIPSStateCode' ordinal='3' />
+            <column datatype='integer' name='FIPSCountyCode' ordinal='4' />
+            <column datatype='integer' name='MSA' ordinal='5' />
+            <column datatype='integer' name='FeatureID' ordinal='6' />
+            <column datatype='real' name='Tract' ordinal='7' />
+            <column datatype='real' name='MinPer' ordinal='8' />
+            <column datatype='integer' name='TraMedY' ordinal='9' />
+            <column datatype='integer' name='LocMedY' ordinal='10' />
+            <column datatype='real' name='Tractrat' ordinal='11' />
+            <column datatype='integer' name='Income' ordinal='12' />
+            <column datatype='integer' name='CurAreY' ordinal='13' />
+            <column datatype='real' name='IncRat' ordinal='14' />
+            <column datatype='integer' name='UPB' ordinal='15' />
+            <column datatype='real' name='LTV' ordinal='16' />
+            <column datatype='integer' name='MortDate' ordinal='17' />
+            <column datatype='integer' name='AcquDate' ordinal='18' />
+            <column datatype='integer' name='Purpose' ordinal='19' />
+            <column datatype='integer' name='Coop' ordinal='20' />
+            <column datatype='integer' name='Product' ordinal='21' />
+            <column datatype='integer' name='FedGuar' ordinal='22' />
+            <column datatype='integer' name='Term' ordinal='23' />
+            <column datatype='integer' name='AmorTerm' ordinal='24' />
+            <column datatype='integer' name='SellType' ordinal='25' />
+            <column datatype='integer' name='NumBor' ordinal='26' />
+            <column datatype='integer' name='First' ordinal='27' />
+            <column datatype='integer' name='CICA' ordinal='28' />
+            <column datatype='integer' name='BoRace' ordinal='29' />
+            <column datatype='integer' name='CoRace' ordinal='30' />
+            <column datatype='integer' name='BoGender' ordinal='31' />
+            <column datatype='integer' name='CoGender' ordinal='32' />
+            <column datatype='integer' name='BoAge' ordinal='33' />
+            <column datatype='integer' name='CoAge' ordinal='34' />
+            <column datatype='integer' name='Occup' ordinal='35' />
+            <column datatype='integer' name='NumUnits' ordinal='36' />
+            <column datatype='integer' name='Bed1' ordinal='37' />
+            <column datatype='integer' name='Bed2' ordinal='38' />
+            <column datatype='integer' name='Bed3' ordinal='39' />
+            <column datatype='integer' name='Bed4' ordinal='40' />
+            <column datatype='integer' name='Aff1' ordinal='41' />
+            <column datatype='integer' name='Aff2' ordinal='42' />
+            <column datatype='integer' name='Aff3' ordinal='43' />
+            <column datatype='integer' name='Aff4' ordinal='44' />
+            <column datatype='integer' name='Rent1' ordinal='45' />
+            <column datatype='integer' name='Rent2' ordinal='46' />
+            <column datatype='integer' name='Rent3' ordinal='47' />
+            <column datatype='integer' name='Rent4' ordinal='48' />
+            <column datatype='integer' name='RentUt1' ordinal='49' />
+            <column datatype='integer' name='RentUt2' ordinal='50' />
+            <column datatype='integer' name='RentUt3' ordinal='51' />
+            <column datatype='integer' name='RentUt4' ordinal='52' />
+            <column datatype='integer' name='Geog' ordinal='53' />
+            <column datatype='real' name='Rate' ordinal='54' />
+            <column datatype='integer' name='Amount' ordinal='55' />
+            <column datatype='real' name='Front' ordinal='56' />
+            <column datatype='real' name='Back' ordinal='57' />
+            <column datatype='integer' name='BoCreditScor' ordinal='58' />
+            <column datatype='integer' name='CoBoCreditScor' ordinal='59' />
+            <column datatype='real' name='PMI' ordinal='60' />
+            <column datatype='integer' name='Self' ordinal='61' />
+            <column datatype='string' name='PropType' ordinal='62' />
+            <column datatype='integer' name='ArmIndex' ordinal='63' />
+            <column datatype='integer' name='ArmMarg' ordinal='64' />
+            <column datatype='date' name='PrepayP' ordinal='65' />
+            <column datatype='integer' name='BoEth' ordinal='66' />
+            <column datatype='integer' name='Race2' ordinal='67' />
+            <column datatype='integer' name='Race3' ordinal='68' />
+            <column datatype='integer' name='Race4' ordinal='69' />
+            <column datatype='integer' name='Race5' ordinal='70' />
+            <column datatype='integer' name='CoEth' ordinal='71' />
+            <column datatype='integer' name='Corace2' ordinal='72' />
+            <column datatype='integer' name='Corace3' ordinal='73' />
+            <column datatype='integer' name='Corace4' ordinal='74' />
+            <column datatype='integer' name='Corace5' ordinal='75' />
+            <column datatype='integer' name='HOEPA' ordinal='76' />
+            <column datatype='integer' name='LienStatus' ordinal='77' />
+            <column datatype='integer' name='SpcHsgGoals' ordinal='78' />
+            <column datatype='integer' name='FedFinStbltyPlan' ordinal='79' />
+            <column datatype='integer' name='AcqTyp' ordinal='80' />
+            <column datatype='integer' name='GSEREO' ordinal='81' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:CD10001:no:A1:CD10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Assigned ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Assigned ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Assigned ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bank</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Bank]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Bank</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FIPSStateCode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FIPSStateCode]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FIPSStateCode</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FIPSCountyCode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FIPSCountyCode]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FIPSCountyCode</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MSA</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MSA]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>MSA</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FeatureID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FeatureID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FeatureID</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tract</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Tract]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Tract</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MinPer</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MinPer]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>MinPer</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TraMedY</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TraMedY]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>TraMedY</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LocMedY</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[LocMedY]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>LocMedY</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tractrat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Tractrat]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Tractrat</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Income]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Income</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CurAreY</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CurAreY]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CurAreY</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>IncRat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[IncRat]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>IncRat</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>UPB</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[UPB]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>UPB</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LTV</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LTV]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>LTV</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MortDate</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MortDate]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>MortDate</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AcquDate</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AcquDate]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>AcquDate</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Purpose</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Purpose]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Purpose</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Coop</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Coop]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Coop</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Product]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Product</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FedGuar</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FedGuar]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FedGuar</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Term</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Term]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Term</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AmorTerm</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AmorTerm]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>AmorTerm</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SellType</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SellType]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>SellType</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NumBor</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NumBor]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>NumBor</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>First</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[First]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>First</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CICA</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CICA]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CICA</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BoRace</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BoRace]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>BoRace</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CoRace</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CoRace]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CoRace</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BoGender</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BoGender]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>BoGender</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CoGender</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CoGender]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CoGender</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BoAge</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BoAge]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>BoAge</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CoAge</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CoAge]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CoAge</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Occup</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Occup]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Occup</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NumUnits</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NumUnits]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>NumUnits</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bed1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Bed1]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Bed1</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bed2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Bed2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Bed2</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bed3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Bed3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Bed3</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bed4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Bed4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Bed4</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aff1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Aff1]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aff1</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aff2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Aff2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aff2</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aff3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Aff3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aff3</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aff4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Aff4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aff4</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rent1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rent1]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Rent1</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rent2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rent2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Rent2</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rent3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rent3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Rent3</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rent4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rent4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Rent4</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RentUt1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RentUt1]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>RentUt1</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RentUt2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RentUt2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>RentUt2</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RentUt3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RentUt3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>RentUt3</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RentUt4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[RentUt4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>RentUt4</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Geog</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Geog]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Geog</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Rate]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Rate</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Amount]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Amount</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Front</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Front]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Front</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Back</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Back]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Back</remote-alias>
+            <ordinal>57</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BoCreditScor</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BoCreditScor]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>BoCreditScor</remote-alias>
+            <ordinal>58</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CoBoCreditScor</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CoBoCreditScor]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CoBoCreditScor</remote-alias>
+            <ordinal>59</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PMI</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PMI]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>PMI</remote-alias>
+            <ordinal>60</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Self</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Self]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Self</remote-alias>
+            <ordinal>61</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PropType</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PropType]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>PropType</remote-alias>
+            <ordinal>62</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ArmIndex</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ArmIndex]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>ArmIndex</remote-alias>
+            <ordinal>63</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ArmMarg</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ArmMarg]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>ArmMarg</remote-alias>
+            <ordinal>64</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PrepayP</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[PrepayP]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>PrepayP</remote-alias>
+            <ordinal>65</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BoEth</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[BoEth]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>BoEth</remote-alias>
+            <ordinal>66</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Race2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Race2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Race2</remote-alias>
+            <ordinal>67</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Race3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Race3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Race3</remote-alias>
+            <ordinal>68</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Race4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Race4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Race4</remote-alias>
+            <ordinal>69</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Race5</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Race5]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Race5</remote-alias>
+            <ordinal>70</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CoEth</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CoEth]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>CoEth</remote-alias>
+            <ordinal>71</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Corace2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Corace2]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Corace2</remote-alias>
+            <ordinal>72</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Corace3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Corace3]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Corace3</remote-alias>
+            <ordinal>73</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Corace4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Corace4]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Corace4</remote-alias>
+            <ordinal>74</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Corace5</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Corace5]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Corace5</remote-alias>
+            <ordinal>75</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>HOEPA</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[HOEPA]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>HOEPA</remote-alias>
+            <ordinal>76</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LienStatus</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[LienStatus]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>LienStatus</remote-alias>
+            <ordinal>77</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SpcHsgGoals</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SpcHsgGoals]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>SpcHsgGoals</remote-alias>
+            <ordinal>78</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FedFinStbltyPlan</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FedFinStbltyPlan]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FedFinStbltyPlan</remote-alias>
+            <ordinal>79</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AcqTyp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AcqTyp]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>AcqTyp</remote-alias>
+            <ordinal>80</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GSEREO</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[GSEREO]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>GSEREO</remote-alias>
+            <ordinal>81</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_F12059C096114678981614DB57576134]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Acq Typ' datatype='integer' name='[AcqTyp]' role='measure' type='quantitative' />
+      <column caption='Acqu Date' datatype='integer' name='[AcquDate]' role='measure' type='quantitative' />
+      <column caption='Amor Term' datatype='integer' name='[AmorTerm]' role='measure' type='quantitative' />
+      <column caption='Arm Index' datatype='integer' name='[ArmIndex]' role='measure' type='quantitative' />
+      <column caption='Arm Marg' datatype='integer' name='[ArmMarg]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Assigned ID]' role='dimension' type='ordinal' />
+      <column caption='Bo Age' datatype='integer' name='[BoAge]' role='measure' type='quantitative' />
+      <column caption='Bo Credit Scor' datatype='integer' name='[BoCreditScor]' role='measure' type='quantitative' />
+      <column caption='Bo Eth' datatype='integer' name='[BoEth]' role='measure' type='quantitative' />
+      <column caption='Bo Gender' datatype='integer' name='[BoGender]' role='measure' type='quantitative' />
+      <column caption='Bo Race' datatype='integer' name='[BoRace]' role='measure' type='quantitative' />
+      <column caption='Cica' datatype='integer' name='[CICA]' role='measure' type='quantitative' />
+      <column caption='Monthly Inc' datatype='real' name='[Calculation_989947519039995904]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Income]/12' />
+      </column>
+      <column caption='Co Age' datatype='integer' name='[CoAge]' role='measure' type='quantitative' />
+      <column caption='Co Bo Credit Scor' datatype='integer' name='[CoBoCreditScor]' role='measure' type='quantitative' />
+      <column caption='Co Eth' datatype='integer' name='[CoEth]' role='measure' type='quantitative' />
+      <column caption='Co Gender' datatype='integer' name='[CoGender]' role='measure' type='quantitative' />
+      <column caption='Co Race' datatype='integer' name='[CoRace]' role='measure' type='quantitative' />
+      <column caption='Cur Are Y' datatype='integer' name='[CurAreY]' role='measure' type='quantitative' />
+      <column caption='FIPS County Code' datatype='integer' name='[FIPSCountyCode]' role='dimension' type='ordinal' />
+      <column caption='FIPS State Code' datatype='integer' name='[FIPSStateCode]' role='dimension' type='ordinal' />
+      <column caption='Feature ID' datatype='integer' name='[FeatureID]' role='dimension' type='ordinal' />
+      <column caption='Fed Fin Stblty Plan' datatype='integer' name='[FedFinStbltyPlan]' role='measure' type='quantitative' />
+      <column caption='Fed Guar' datatype='integer' name='[FedGuar]' role='measure' type='quantitative' />
+      <column caption='Gsereo' datatype='integer' name='[GSEREO]' role='measure' type='quantitative' />
+      <column caption='Hoepa' datatype='integer' name='[HOEPA]' role='measure' type='quantitative' />
+      <column caption='Inc Rat' datatype='real' name='[IncRat]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Income (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='4' formula='[Income]' peg='0' size='59497' />
+      </column>
+      <column datatype='integer' name='[Income]' role='measure' type='quantitative' />
+      <column caption='Lien Status' datatype='integer' name='[LienStatus]' role='measure' type='quantitative' />
+      <column caption='Loc Med Y' datatype='integer' name='[LocMedY]' role='measure' type='quantitative' />
+      <column caption='Min Per' datatype='real' name='[MinPer]' role='measure' type='quantitative' />
+      <column caption='Mort Date' datatype='integer' name='[MortDate]' role='measure' type='quantitative' />
+      <column caption='Num Bor' datatype='integer' name='[NumBor]' role='measure' type='quantitative' />
+      <column caption='Num Units' datatype='integer' name='[NumUnits]' role='measure' type='quantitative' />
+      <column caption='Prepay P' datatype='date' name='[PrepayP]' role='dimension' type='ordinal' />
+      <column caption='Prop Type' datatype='string' name='[PropType]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Purpose]' role='measure' type='quantitative' />
+      <column caption='Sell Type' datatype='integer' name='[SellType]' role='measure' type='quantitative' />
+      <column caption='Spc Hsg Goals' datatype='integer' name='[SpcHsgGoals]' role='measure' type='quantitative' />
+      <column caption='Tra Med Y' datatype='integer' name='[TraMedY]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <_.fcp.ObjectModelTableType.true...column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_F12059C096114678981614DB57576134]' role='measure' type='quantitative' />
+      <column-instance column='[Purpose]' derivation='Attribute' name='[attr:Purpose:ok]' pivot='key' type='ordinal' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='false' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[attr:Purpose:ok]' type='palette'>
+            <map to='#499894'>
+              <bucket>17</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>1</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>16479</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>5</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>53</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>18</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>7</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>1929</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>2</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>18192</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>374</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>9</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>93</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>136</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>811</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>5614</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>27</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>%many-values%</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>15</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>3</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>35009</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>224</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>36</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>4</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Year' />
+        <field-sort-custom-order field='Assigned ID' />
+        <field-sort-custom-order field='Bank' />
+        <field-sort-custom-order field='FIPSStateCode' />
+        <field-sort-custom-order field='FIPSCountyCode' />
+        <field-sort-custom-order field='MSA' />
+        <field-sort-custom-order field='FeatureID' />
+        <field-sort-custom-order field='Tract' />
+        <field-sort-custom-order field='MinPer' />
+        <field-sort-custom-order field='TraMedY' />
+        <field-sort-custom-order field='LocMedY' />
+        <field-sort-custom-order field='Tractrat' />
+        <field-sort-custom-order field='Income' />
+        <field-sort-custom-order field='CurAreY' />
+        <field-sort-custom-order field='Calculation_989947519039995904' />
+        <field-sort-custom-order field='IncRat' />
+        <field-sort-custom-order field='UPB' />
+        <field-sort-custom-order field='LTV' />
+        <field-sort-custom-order field='MortDate' />
+        <field-sort-custom-order field='AcquDate' />
+        <field-sort-custom-order field='Purpose' />
+        <field-sort-custom-order field='Coop' />
+        <field-sort-custom-order field='Product' />
+        <field-sort-custom-order field='FedGuar' />
+        <field-sort-custom-order field='Term' />
+        <field-sort-custom-order field='AmorTerm' />
+        <field-sort-custom-order field='SellType' />
+        <field-sort-custom-order field='NumBor' />
+        <field-sort-custom-order field='First' />
+        <field-sort-custom-order field='CICA' />
+        <field-sort-custom-order field='BoRace' />
+        <field-sort-custom-order field='CoRace' />
+        <field-sort-custom-order field='BoGender' />
+        <field-sort-custom-order field='CoGender' />
+        <field-sort-custom-order field='BoAge' />
+        <field-sort-custom-order field='CoAge' />
+        <field-sort-custom-order field='Occup' />
+        <field-sort-custom-order field='NumUnits' />
+        <field-sort-custom-order field='Bed1' />
+        <field-sort-custom-order field='Bed2' />
+        <field-sort-custom-order field='Bed3' />
+        <field-sort-custom-order field='Bed4' />
+        <field-sort-custom-order field='Aff1' />
+        <field-sort-custom-order field='Aff2' />
+        <field-sort-custom-order field='Aff3' />
+        <field-sort-custom-order field='Aff4' />
+        <field-sort-custom-order field='Rent1' />
+        <field-sort-custom-order field='Rent2' />
+        <field-sort-custom-order field='Rent3' />
+        <field-sort-custom-order field='Rent4' />
+        <field-sort-custom-order field='RentUt1' />
+        <field-sort-custom-order field='RentUt2' />
+        <field-sort-custom-order field='RentUt3' />
+        <field-sort-custom-order field='RentUt4' />
+        <field-sort-custom-order field='Geog' />
+        <field-sort-custom-order field='Rate' />
+        <field-sort-custom-order field='Amount' />
+        <field-sort-custom-order field='Front' />
+        <field-sort-custom-order field='Back' />
+        <field-sort-custom-order field='BoCreditScor' />
+        <field-sort-custom-order field='CoBoCreditScor' />
+        <field-sort-custom-order field='PMI' />
+        <field-sort-custom-order field='Self' />
+        <field-sort-custom-order field='PropType' />
+        <field-sort-custom-order field='ArmIndex' />
+        <field-sort-custom-order field='ArmMarg' />
+        <field-sort-custom-order field='PrepayP' />
+        <field-sort-custom-order field='BoEth' />
+        <field-sort-custom-order field='Race2' />
+        <field-sort-custom-order field='Race3' />
+        <field-sort-custom-order field='Race4' />
+        <field-sort-custom-order field='Race5' />
+        <field-sort-custom-order field='CoEth' />
+        <field-sort-custom-order field='Corace2' />
+        <field-sort-custom-order field='Corace3' />
+        <field-sort-custom-order field='Corace4' />
+        <field-sort-custom-order field='Corace5' />
+        <field-sort-custom-order field='HOEPA' />
+        <field-sort-custom-order field='LienStatus' />
+        <field-sort-custom-order field='SpcHsgGoals' />
+        <field-sort-custom-order field='FedFinStbltyPlan' />
+        <field-sort-custom-order field='AcqTyp' />
+        <field-sort-custom-order field='GSEREO' />
+        <field-sort-custom-order field='Income (bin)' />
+      </field-sort-info>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_F12059C096114678981614DB57576134'>
+            <properties context=''>
+              <relation connection='excel-direct.19sak9s0f83qy21bx0atg1ueem20' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:CD10001:no:A1:CD10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='Year' ordinal='0' />
+                  <column datatype='integer' name='Assigned ID' ordinal='1' />
+                  <column datatype='string' name='Bank' ordinal='2' />
+                  <column datatype='integer' name='FIPSStateCode' ordinal='3' />
+                  <column datatype='integer' name='FIPSCountyCode' ordinal='4' />
+                  <column datatype='integer' name='MSA' ordinal='5' />
+                  <column datatype='integer' name='FeatureID' ordinal='6' />
+                  <column datatype='real' name='Tract' ordinal='7' />
+                  <column datatype='real' name='MinPer' ordinal='8' />
+                  <column datatype='integer' name='TraMedY' ordinal='9' />
+                  <column datatype='integer' name='LocMedY' ordinal='10' />
+                  <column datatype='real' name='Tractrat' ordinal='11' />
+                  <column datatype='integer' name='Income' ordinal='12' />
+                  <column datatype='integer' name='CurAreY' ordinal='13' />
+                  <column datatype='real' name='IncRat' ordinal='14' />
+                  <column datatype='integer' name='UPB' ordinal='15' />
+                  <column datatype='real' name='LTV' ordinal='16' />
+                  <column datatype='integer' name='MortDate' ordinal='17' />
+                  <column datatype='integer' name='AcquDate' ordinal='18' />
+                  <column datatype='integer' name='Purpose' ordinal='19' />
+                  <column datatype='integer' name='Coop' ordinal='20' />
+                  <column datatype='integer' name='Product' ordinal='21' />
+                  <column datatype='integer' name='FedGuar' ordinal='22' />
+                  <column datatype='integer' name='Term' ordinal='23' />
+                  <column datatype='integer' name='AmorTerm' ordinal='24' />
+                  <column datatype='integer' name='SellType' ordinal='25' />
+                  <column datatype='integer' name='NumBor' ordinal='26' />
+                  <column datatype='integer' name='First' ordinal='27' />
+                  <column datatype='integer' name='CICA' ordinal='28' />
+                  <column datatype='integer' name='BoRace' ordinal='29' />
+                  <column datatype='integer' name='CoRace' ordinal='30' />
+                  <column datatype='integer' name='BoGender' ordinal='31' />
+                  <column datatype='integer' name='CoGender' ordinal='32' />
+                  <column datatype='integer' name='BoAge' ordinal='33' />
+                  <column datatype='integer' name='CoAge' ordinal='34' />
+                  <column datatype='integer' name='Occup' ordinal='35' />
+                  <column datatype='integer' name='NumUnits' ordinal='36' />
+                  <column datatype='integer' name='Bed1' ordinal='37' />
+                  <column datatype='integer' name='Bed2' ordinal='38' />
+                  <column datatype='integer' name='Bed3' ordinal='39' />
+                  <column datatype='integer' name='Bed4' ordinal='40' />
+                  <column datatype='integer' name='Aff1' ordinal='41' />
+                  <column datatype='integer' name='Aff2' ordinal='42' />
+                  <column datatype='integer' name='Aff3' ordinal='43' />
+                  <column datatype='integer' name='Aff4' ordinal='44' />
+                  <column datatype='integer' name='Rent1' ordinal='45' />
+                  <column datatype='integer' name='Rent2' ordinal='46' />
+                  <column datatype='integer' name='Rent3' ordinal='47' />
+                  <column datatype='integer' name='Rent4' ordinal='48' />
+                  <column datatype='integer' name='RentUt1' ordinal='49' />
+                  <column datatype='integer' name='RentUt2' ordinal='50' />
+                  <column datatype='integer' name='RentUt3' ordinal='51' />
+                  <column datatype='integer' name='RentUt4' ordinal='52' />
+                  <column datatype='integer' name='Geog' ordinal='53' />
+                  <column datatype='real' name='Rate' ordinal='54' />
+                  <column datatype='integer' name='Amount' ordinal='55' />
+                  <column datatype='real' name='Front' ordinal='56' />
+                  <column datatype='real' name='Back' ordinal='57' />
+                  <column datatype='integer' name='BoCreditScor' ordinal='58' />
+                  <column datatype='integer' name='CoBoCreditScor' ordinal='59' />
+                  <column datatype='real' name='PMI' ordinal='60' />
+                  <column datatype='integer' name='Self' ordinal='61' />
+                  <column datatype='string' name='PropType' ordinal='62' />
+                  <column datatype='integer' name='ArmIndex' ordinal='63' />
+                  <column datatype='integer' name='ArmMarg' ordinal='64' />
+                  <column datatype='date' name='PrepayP' ordinal='65' />
+                  <column datatype='integer' name='BoEth' ordinal='66' />
+                  <column datatype='integer' name='Race2' ordinal='67' />
+                  <column datatype='integer' name='Race3' ordinal='68' />
+                  <column datatype='integer' name='Race4' ordinal='69' />
+                  <column datatype='integer' name='Race5' ordinal='70' />
+                  <column datatype='integer' name='CoEth' ordinal='71' />
+                  <column datatype='integer' name='Corace2' ordinal='72' />
+                  <column datatype='integer' name='Corace3' ordinal='73' />
+                  <column datatype='integer' name='Corace4' ordinal='74' />
+                  <column datatype='integer' name='Corace5' ordinal='75' />
+                  <column datatype='integer' name='HOEPA' ordinal='76' />
+                  <column datatype='integer' name='LienStatus' ordinal='77' />
+                  <column datatype='integer' name='SpcHsgGoals' ordinal='78' />
+                  <column datatype='integer' name='FedFinStbltyPlan' ordinal='79' />
+                  <column datatype='integer' name='AcqTyp' ordinal='80' />
+                  <column datatype='integer' name='GSEREO' ordinal='81' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Multiple Connections)' name='federated.1p8jj9i1i9cped181rg070jkc8ws' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1p8jj9i1i9cped181rg070jkc8ws'>
+            <column caption='Monthly Inc' datatype='real' name='[Calculation_989947519039995904]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Income]/12' />
+            </column>
+            <column datatype='integer' name='[Income]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Rate]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_989947519039995904]' derivation='None' name='[none:Calculation_989947519039995904:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Rate]' derivation='Sum' name='[sum:Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='refline'>
+            <format attr='stroke-color' id='refline0' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1p8jj9i1i9cped181rg070jkc8ws].[sum:Rate:qk]</rows>
+        <cols>[federated.1p8jj9i1i9cped181rg070jkc8ws].[none:Calculation_989947519039995904:qk]</cols>
+      </table>
+      <simple-id uuid='{F6D7220A-5157-4A42-B267-30AD290C6EB0}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[attr:Purpose:ok]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[avg:Rate:ok]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[cnt:Purpose:qk]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[none:BoCreditScor:ok]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[none:BoCreditScor:qk]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[none:Calculation_989947519039995904:qk]</field>
+            <field>[federated.1p8jj9i1i9cped181rg070jkc8ws].[none:PropType:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8C880EEB-6C89-4323-9B84-4D350E1CFD2A}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+      AABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>

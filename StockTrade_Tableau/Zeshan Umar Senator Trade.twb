@@ -1,0 +1,2887 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20204.22.0915.0322                               -->
+<workbook original-version='18.1' source-build='2020.4.22 (20204.22.0915.0322)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <ISO8601DefaultCalendarPref />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='trades_senators_joined_final' inline='true' name='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5' version='18.1'>
+      <repository-location id='trades_senators_joined_final' path='/t/datavizscheller/datasources' revision='1.2' site='datavizscheller' />
+      <connection channel='https' class='sqlproxy' dbname='trades_senators_joined_final' directory='/dataserver' port='443' server='us-east-1.online.tableau.com' username=''>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation name='sqlproxy' table='[sqlproxy]' type='table' />
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation name='sqlproxy' table='[sqlproxy]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Amount</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Amount]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Amount</remote-alias>
+            <ordinal>9</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Asset Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Asset Name]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Asset Name</remote-alias>
+            <ordinal>29</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Asset Owner</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Asset Owner]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Asset Owner</remote-alias>
+            <ordinal>6</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Asset Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Asset Type]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Asset Type</remote-alias>
+            <ordinal>7</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Close</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Close]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Close</remote-alias>
+            <ordinal>14</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date of swearing</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date of swearing]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Date of swearing</remote-alias>
+            <ordinal>24</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>1</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Disclosure Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Disclosure Date]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Disclosure Date</remote-alias>
+            <ordinal>11</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>1</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>First Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[First Name]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>First Name</remote-alias>
+            <ordinal>18</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Industry</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Industry]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Industry</remote-alias>
+            <ordinal>27</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Instrument Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Instrument Type]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Instrument Type</remote-alias>
+            <ordinal>28</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Key</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Key]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Key</remote-alias>
+            <ordinal>2</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Last Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Last Name]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Last Name</remote-alias>
+            <ordinal>20</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Last_First</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Last_First]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Last_First</remote-alias>
+            <ordinal>4</ordinal>
+            <layered>true</layered>
+            <caption>Last First</caption>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='measure'>
+            <remote-name>Lower Range</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Lower Range]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Lower Range</remote-alias>
+            <ordinal>12</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Method of Selection</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Method of Selection]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Method of Selection</remote-alias>
+            <ordinal>23</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Middle Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Middle Name]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Middle Name</remote-alias>
+            <ordinal>19</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Party-State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Party-State]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Party-State</remote-alias>
+            <ordinal>22</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Party</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Party]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Party</remote-alias>
+            <ordinal>25</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price Missing</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Price Missing]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Price Missing</remote-alias>
+            <ordinal>16</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='measure'>
+            <remote-name>Price1</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Price1]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Price1</remote-alias>
+            <ordinal>15</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='measure'>
+            <remote-name>Price2</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Price2]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Price2</remote-alias>
+            <ordinal>17</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sale Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Sale Type]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Sale Type</remote-alias>
+            <ordinal>8</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Senator Name (Last Name, First Name)</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Senator Name (Last Name, First Name)]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Senator Name (Last Name, First Name)</remote-alias>
+            <ordinal>3</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Senator</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Senator]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Senator</remote-alias>
+            <ordinal>10</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>26</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Suffix</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Suffix]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Suffix</remote-alias>
+            <ordinal>21</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ticker</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Ticker]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Ticker</remote-alias>
+            <ordinal>0</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='integer' name='field-type'>2</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Transaction Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Transaction Date]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Transaction Date</remote-alias>
+            <ordinal>1</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>1</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='measure'>
+            <remote-name>Upper Range</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Upper Range]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>Upper Range</remote-alias>
+            <ordinal>13</ordinal>
+            <layered>true</layered>
+            <family>trades_stocks</family>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[transaction_date]</local-name>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias>transaction_date</remote-alias>
+            <ordinal>5</ordinal>
+            <layered>true</layered>
+            <caption>Transaction Date1</caption>
+            <family>trades_stocks</family>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='field-type'>1</attribute>
+              <attribute datatype='integer' name='role'>0</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[trades!stocks_FC3266788299464A8B4BD820FFF372C9]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sqlproxy]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='boolean' name='CAP_CREATE_TEMP_TABLES'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_BLENDING_ALWAYS_USE_LOCAL_MAPPING_TABLES'>false</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_BLENDING_PREFER_LOCAL_MAPPING_TABLES'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_BLENDING_REMOTE_MAPPING_TABLES'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_CASE_INSENSITIVE_CONTAINS'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_IGNORE_HINT_CHECK_NOT_NULL'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_SORT_BY'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_SUBQUERIES'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_SUBQUERY_QUERY_CONTEXT'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_SUPPORTS_LODJOINS'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_SUPPORT_ANALYTIC_FUNCTIONS'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_TOP_N'>true</attribute>
+              <attribute datatype='boolean' name='CAP_QUERY_USE_QUERY_FUSION'>true</attribute>
+              <attribute datatype='boolean' name='CAP_SUPPORTS_SPLIT_FROM_LEFT'>true</attribute>
+              <attribute datatype='boolean' name='CAP_SUPPORTS_SPLIT_FROM_RIGHT'>true</attribute>
+              <attribute datatype='integer' name='charset'>0</attribute>
+              <attribute datatype='string' name='collation'>&quot;binary&quot;</attribute>
+              <attribute datatype='string' name='datasource'>&quot;<![CDATA[<?xml version='1.0' encoding='utf-8' ?>
+
+<datasource :source-version='18.1' formatted-name='federated.0nrc95816qgvwg11s86041iggqvg' inline='true' version='18.1' xml:base='https://us-east-1.online.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelExtractV2.true...ObjectModelExtractV2 />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+  </document-format-change-manifest>
+  <repository-location id='trades_senators_joined_final' path='/t/datavizscheller/datasources' revision='1.2' site='datavizscheller' />
+  <connection channel='https' class='sqlproxy' dbname='trades_senators_joined_final' directory='/dataserver' port='443' server='us-east-1.online.tableau.com'>
+    <_.fcp.ObjectModelEncapsulateLegacy.false...relation name='sqlproxy' table='[sqlproxy]' type='table' />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...relation name='sqlproxy' table='[sqlproxy]' type='table' />
+    <cols>
+      <map key='[Amount]' value='[sqlproxy].[Amount]' />
+      <map key='[Asset Name]' value='[sqlproxy].[Asset Name]' />
+      <map key='[Asset Owner]' value='[sqlproxy].[Asset Owner]' />
+      <map key='[Asset Type]' value='[sqlproxy].[Asset Type]' />
+      <map key='[Close]' value='[sqlproxy].[Close]' />
+      <map key='[Date of swearing]' value='[sqlproxy].[Date of swearing]' />
+      <map key='[Disclosure Date]' value='[sqlproxy].[Disclosure Date]' />
+      <map key='[First Name]' value='[sqlproxy].[First Name]' />
+      <map key='[Industry]' value='[sqlproxy].[Industry]' />
+      <map key='[Instrument Type]' value='[sqlproxy].[Instrument Type]' />
+      <map key='[Key]' value='[sqlproxy].[Key]' />
+      <map key='[Last Name]' value='[sqlproxy].[Last Name]' />
+      <map key='[Last_First]' value='[sqlproxy].[Last_First]' />
+      <map key='[Lower Range]' value='[sqlproxy].[Lower Range]' />
+      <map key='[Method of Selection]' value='[sqlproxy].[Method of Selection]' />
+      <map key='[Middle Name]' value='[sqlproxy].[Middle Name]' />
+      <map key='[Party-State]' value='[sqlproxy].[Party-State]' />
+      <map key='[Party]' value='[sqlproxy].[Party]' />
+      <map key='[Price Missing]' value='[sqlproxy].[Price Missing]' />
+      <map key='[Price1]' value='[sqlproxy].[Price1]' />
+      <map key='[Price2]' value='[sqlproxy].[Price2]' />
+      <map key='[Sale Type]' value='[sqlproxy].[Sale Type]' />
+      <map key='[Senator Name (Last Name, First Name)]' value='[sqlproxy].[Senator Name (Last Name, First Name)]' />
+      <map key='[Senator]' value='[sqlproxy].[Senator]' />
+      <map key='[State]' value='[sqlproxy].[State]' />
+      <map key='[Suffix]' value='[sqlproxy].[Suffix]' />
+      <map key='[Ticker]' value='[sqlproxy].[Ticker]' />
+      <map key='[Transaction Date]' value='[sqlproxy].[Transaction Date]' />
+      <map key='[Upper Range]' value='[sqlproxy].[Upper Range]' />
+      <map key='[transaction_date]' value='[sqlproxy].[transaction_date]' />
+    </cols>
+  </connection>
+  <aliases enabled='yes' />
+  <column aggregation='Count' caption='Last First' datatype='string' default-type='nominal' name='[Last_First]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+  <column aggregation='Count' datatype='string' default-type='nominal' name='[Party-State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+  <column aggregation='Count' datatype='string' default-type='nominal' name='[State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+  <_.fcp.ObjectModelTableType.true...column aggregation='Count' caption='trades_stocks' datatype='table' default-type='quantitative' name='[__tableau_internal_object_id__].[trades!stocks_FC3266788299464A8B4BD820FFF372C9]' pivot='key' role='measure' type='quantitative' user-datatype='table' visual-totals='Default' />
+  <column aggregation='Year' caption='Transaction Date1' datatype='date' default-type='ordinal' name='[transaction_date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+  <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+  <semantic-values>
+    <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+  </semantic-values>
+  <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    <objects>
+      <object caption='trades_stocks' id='trades!stocks_FC3266788299464A8B4BD820FFF372C9'>
+        <properties context=''>
+          <relation name='sqlproxy' table='[sqlproxy]' type='table' />
+        </properties>
+      </object>
+    </objects>
+  </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+</datasource>
+]]>&quot;</attribute>
+              <attribute datatype='string' name='dialect-definition'>&quot;<![CDATA[<dialect-definition>
+  <primary-dialect class='hyper' version='0.0.0'>
+  </primary-dialect>
+</dialect-definition>
+]]>&quot;</attribute>
+              <attribute datatype='boolean' name='extract-active'>true</attribute>
+              <attribute datatype='boolean' name='fast-get-server-time'>true</attribute>
+              <attribute datatype='string' name='update-time'>&quot;10/22/2022 4:41:56 PM&quot;</attribute>
+            </attributes>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <overridable-settings>
+        <date-options fiscal-year-start='january' start-of-week='sunday' />
+        <default-date-format />
+        <default-calendar-type>Gregorian</default-calendar-type>
+      </overridable-settings>
+      <aliases enabled='yes' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Amount]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Asset Name]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Asset Owner]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Asset Type]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Close]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Year' datatype='date' default-type='ordinal' layered='true' name='[Date of swearing]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+      <column aggregation='Year' datatype='date' default-type='ordinal' layered='true' name='[Disclosure Date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[First Name]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Industry]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Instrument Type]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Key]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Last Name]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' caption='Last First' datatype='string' default-type='nominal' layered='true' name='[Last_First]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Sum' datatype='integer' default-type='quantitative' layered='true' name='[Lower Range]' pivot='key' role='measure' type='quantitative' user-datatype='integer' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Method of Selection]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Middle Name]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Party-State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Party]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Price Missing]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Sum' datatype='real' default-type='quantitative' layered='true' name='[Price1]' pivot='key' role='measure' type='quantitative' user-datatype='real' visual-totals='Default' />
+      <column aggregation='Sum' datatype='real' default-type='quantitative' layered='true' name='[Price2]' pivot='key' role='measure' type='quantitative' user-datatype='real' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Sale Type]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Senator Name (Last Name, First Name)]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Senator]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Suffix]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Ticker]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+      <column aggregation='Year' datatype='date' default-type='ordinal' layered='true' name='[Transaction Date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+      <column aggregation='Sum' datatype='integer' default-type='quantitative' layered='true' name='[Upper Range]' pivot='key' role='measure' type='quantitative' user-datatype='integer' visual-totals='Default' />
+      <_.fcp.ObjectModelTableType.true...column aggregation='Count' caption='trades_stocks' datatype='table' default-type='quantitative' layered='true' name='[__tableau_internal_object_id__].[trades!stocks_FC3266788299464A8B4BD820FFF372C9]' pivot='key' role='measure' type='quantitative' user-datatype='table' visual-totals='Default' />
+      <column aggregation='Count' caption='Transaction Date' datatype='date' default-type='ordinal' layered='true' name='[transaction_date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+      <column-instance column='[Industry]' derivation='None' name='[none:Industry:nk]' pivot='key' type='nominal' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Industry:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Communications &amp; Networking&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Leisure Products&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Freight &amp; Logistics Services&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Residential &amp; Commercial REIT&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Beverages&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Hotels &amp; Entertainment Services&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Real Estate Operations&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Telecommunications Services&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Consumer Goods Conglomerates&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Multiline Utilities&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Computers, Phones &amp; Household Electronics&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Machinery, Equipment &amp; Components&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Biotechnology &amp; Medical Research&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Household Goods&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Renewable Energy&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Textiles &amp; Apparel&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Food &amp; Drug Retailing&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Paper &amp; Forest Products&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Pharmaceuticals&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Aerospace &amp; Defense&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Healthcare Equipment &amp; Supplies&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Semiconductors &amp; Semiconductor Equipment&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Electronic Equipment &amp; Parts&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Passenger Transportation Services&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Chemicals&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Insurance&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Unknown&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Containers &amp; Packaging&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Office Equipment&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Diversified Retail&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Natural Gas Utilities&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Oil &amp; Gas&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Financial Technology (Fintech) &amp; Infrastructure&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Personal &amp; Household Products &amp; Services&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Food &amp; Tobacco&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Professional &amp; Commercial Services&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Construction &amp; Engineering&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Media &amp; Publishing&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Collective Investments&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Investment Banking &amp; Investment Services&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Water Utilities&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Automobiles &amp; Auto Parts&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Healthcare Providers &amp; Services&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Software &amp; IT Services&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Electrical Utilities &amp; IPPs&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Oil &amp; Gas Related Equipment and Services&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Construction Materials&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Metals &amp; Mining&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Transport Infrastructure&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Banking Services&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Holding Companies&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Homebuilding &amp; Construction Supplies&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Specialty Retailers&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='trades_stocks' id='trades!stocks_FC3266788299464A8B4BD820FFF372C9'>
+            <properties context=''>
+              <relation name='sqlproxy' table='[sqlproxy]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Pie Chart'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='trades_senators_joined_final' name='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5' />
+          </datasources>
+          <datasource-dependencies datasource='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5'>
+            <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Industry]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+            <column-instance column='[transaction_date]' derivation='Count' name='[cnt:transaction_date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Industry]' derivation='None' name='[none:Industry:nk]' pivot='key' type='nominal' />
+            <column aggregation='Count' caption='Transaction Date' datatype='date' default-type='ordinal' layered='true' name='[transaction_date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter from='&quot;Aerospace &amp; Defense&quot;' function='range' level='[none:Industry:nk]' to='&quot;Transport Infrastructure&quot;' />
+              <groupfilter function='member' level='[none:Industry:nk]' member='&quot;Water Utilities&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Software &amp; IT Services&quot;</bucket>
+              <bucket>&quot;Banking Services&quot;</bucket>
+              <bucket>&quot;Pharmaceuticals&quot;</bucket>
+              <bucket>&quot;Semiconductors &amp; Semiconductor Equipment&quot;</bucket>
+              <bucket>&quot;Computers, Phones &amp; Household Electronics&quot;</bucket>
+              <bucket>&quot;Oil &amp; Gas&quot;</bucket>
+              <bucket>&quot;Chemicals&quot;</bucket>
+              <bucket>&quot;Media &amp; Publishing&quot;</bucket>
+              <bucket>&quot;Oil &amp; Gas Related Equipment and Services&quot;</bucket>
+              <bucket>&quot;Healthcare Equipment &amp; Supplies&quot;</bucket>
+              <bucket>&quot;Hotels &amp; Entertainment Services&quot;</bucket>
+              <bucket>&quot;Machinery, Equipment &amp; Components&quot;</bucket>
+              <bucket>&quot;Investment Banking &amp; Investment Services&quot;</bucket>
+              <bucket>&quot;Diversified Retail&quot;</bucket>
+              <bucket>&quot;Metals &amp; Mining&quot;</bucket>
+              <bucket>&quot;Insurance&quot;</bucket>
+              <bucket>&quot;Specialty Retailers&quot;</bucket>
+              <bucket>&quot;Telecommunications Services&quot;</bucket>
+              <bucket>&quot;Freight &amp; Logistics Services&quot;</bucket>
+              <bucket>&quot;Aerospace &amp; Defense&quot;</bucket>
+              <bucket>&quot;Food &amp; Drug Retailing&quot;</bucket>
+              <bucket>&quot;Personal &amp; Household Products &amp; Services&quot;</bucket>
+              <bucket>&quot;Automobiles &amp; Auto Parts&quot;</bucket>
+              <bucket>&quot;Residential &amp; Commercial REIT&quot;</bucket>
+              <bucket>&quot;Food &amp; Tobacco&quot;</bucket>
+              <bucket>&quot;Textiles &amp; Apparel&quot;</bucket>
+              <bucket>&quot;Beverages&quot;</bucket>
+              <bucket>&quot;Consumer Goods Conglomerates&quot;</bucket>
+              <bucket>&quot;Communications &amp; Networking&quot;</bucket>
+              <bucket>&quot;Electronic Equipment &amp; Parts&quot;</bucket>
+              <bucket>&quot;Healthcare Providers &amp; Services&quot;</bucket>
+              <bucket>&quot;Professional &amp; Commercial Services&quot;</bucket>
+              <bucket>&quot;Electrical Utilities &amp; IPPs&quot;</bucket>
+              <bucket>&quot;Containers &amp; Packaging&quot;</bucket>
+              <bucket>&quot;Biotechnology &amp; Medical Research&quot;</bucket>
+              <bucket>&quot;Passenger Transportation Services&quot;</bucket>
+              <bucket>&quot;Household Goods&quot;</bucket>
+              <bucket>&quot;Leisure Products&quot;</bucket>
+              <bucket>&quot;Homebuilding &amp; Construction Supplies&quot;</bucket>
+              <bucket>&quot;Construction &amp; Engineering&quot;</bucket>
+              <bucket>&quot;Construction Materials&quot;</bucket>
+              <bucket>&quot;Multiline Utilities&quot;</bucket>
+              <bucket>&quot;Financial Technology (Fintech) &amp; Infrastructure&quot;</bucket>
+              <bucket>&quot;Collective Investments&quot;</bucket>
+              <bucket>&quot;Water Utilities&quot;</bucket>
+              <bucket>&quot;Real Estate Operations&quot;</bucket>
+              <bucket>&quot;Paper &amp; Forest Products&quot;</bucket>
+              <bucket>&quot;Office Equipment&quot;</bucket>
+              <bucket>&quot;Natural Gas Utilities&quot;</bucket>
+              <bucket>&quot;Transport Infrastructure&quot;</bucket>
+              <bucket>&quot;Renewable Energy&quot;</bucket>
+              <bucket>&quot;Holding Companies&quot;</bucket>
+              <bucket>%all%</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]' />
+              <wedge-size column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]' />
+              <text column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>579</value>
+                <value>&quot;Software &amp; IT Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='1' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>401</value>
+                <value>&quot;Banking Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='2' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>351</value>
+                <value>&quot;Pharmaceuticals&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='3' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>280</value>
+                <value>&quot;Semiconductors &amp; Semiconductor Equipment&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='4' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>220</value>
+                <value>&quot;Computers, Phones &amp; Household Electronics&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='5' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>219</value>
+                <value>&quot;Oil &amp; Gas&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='6' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>216</value>
+                <value>&quot;Chemicals&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='7' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>199</value>
+                <value>&quot;Media &amp; Publishing&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='8' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>192</value>
+                <value>&quot;Oil &amp; Gas Related Equipment and Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='9' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>183</value>
+                <value>&quot;Healthcare Equipment &amp; Supplies&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='10' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>166</value>
+                <value>&quot;Hotels &amp; Entertainment Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='11' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>164</value>
+                <value>&quot;Machinery, Equipment &amp; Components&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='12' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>155</value>
+                <value>&quot;Investment Banking &amp; Investment Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='13' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>152</value>
+                <value>&quot;Diversified Retail&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='14' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>148</value>
+                <value>&quot;Metals &amp; Mining&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='15' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>136</value>
+                <value>&quot;Insurance&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='16' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>133</value>
+                <value>&quot;Specialty Retailers&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='17' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>118</value>
+                <value>&quot;Telecommunications Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='18' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>114</value>
+                <value>&quot;Freight &amp; Logistics Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='19' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>114</value>
+                <value>&quot;Aerospace &amp; Defense&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='20' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>107</value>
+                <value>&quot;Food &amp; Drug Retailing&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='21' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>105</value>
+                <value>&quot;Personal &amp; Household Products &amp; Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='22' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>105</value>
+                <value>&quot;Automobiles &amp; Auto Parts&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='23' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>102</value>
+                <value>&quot;Residential &amp; Commercial REIT&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='24' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>99</value>
+                <value>&quot;Food &amp; Tobacco&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='25' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>98</value>
+                <value>&quot;Textiles &amp; Apparel&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='26' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>96</value>
+                <value>&quot;Beverages&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='27' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>90</value>
+                <value>&quot;Consumer Goods Conglomerates&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='28' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>77</value>
+                <value>&quot;Communications &amp; Networking&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='29' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>67</value>
+                <value>&quot;Electronic Equipment &amp; Parts&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='30' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>64</value>
+                <value>&quot;Healthcare Providers &amp; Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='31' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>62</value>
+                <value>&quot;Professional &amp; Commercial Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='32' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>57</value>
+                <value>&quot;Electrical Utilities &amp; IPPs&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='33' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>53</value>
+                <value>&quot;Containers &amp; Packaging&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='34' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>50</value>
+                <value>&quot;Biotechnology &amp; Medical Research&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='35' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>30</value>
+                <value>&quot;Passenger Transportation Services&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='36' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>19</value>
+                <value>&quot;Household Goods&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='37' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>18</value>
+                <value>&quot;Leisure Products&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='38' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>17</value>
+                <value>&quot;Homebuilding &amp; Construction Supplies&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='39' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>17</value>
+                <value>&quot;Construction &amp; Engineering&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='40' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>12</value>
+                <value>&quot;Financial Technology (Fintech) &amp; Infrastructure&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='41' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>&quot;Transport Infrastructure&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='42' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>15</value>
+                <value>&quot;Construction Materials&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='43' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>14</value>
+                <value>&quot;Multiline Utilities&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='44' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>12</value>
+                <value>&quot;Collective Investments&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='45' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>10</value>
+                <value>&quot;Water Utilities&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='46' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>2</value>
+                <value>&quot;Real Estate Operations&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='47' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>2</value>
+                <value>&quot;Paper &amp; Forest Products&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='48' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>2</value>
+                <value>&quot;Office Equipment&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='49' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>2</value>
+                <value>&quot;Natural Gas Utilities&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='50' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>&quot;Renewable Energy&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='51' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</field>
+                  <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>&quot;Holding Companies&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{7B3B86B7-237C-4C22-9F65-2425DA7C8E1F}' />
+    </worksheet>
+    <worksheet name='Senator Bar'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='trades_senators_joined_final' name='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5' />
+          </datasources>
+          <datasource-dependencies datasource='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5'>
+            <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Senator]' pivot='key' role='dimension' type='nominal' user-datatype='string' visual-totals='Default' />
+            <column-instance column='[transaction_date]' derivation='Count' name='[cnt:transaction_date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Senator]' derivation='None' name='[none:Senator:nk]' pivot='key' type='nominal' />
+            <column aggregation='Count' caption='Transaction Date' datatype='date' default-type='ordinal' layered='true' name='[transaction_date]' pivot='key' role='dimension' type='ordinal' user-datatype='date' visual-totals='Default' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Senator:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:transaction_date:qk]</rows>
+        <cols>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Senator:nk]</cols>
+      </table>
+      <simple-id uuid='{EB49F50A-62AF-4C5F-B122-06E5777EB9F2}' />
+    </worksheet>
+    <worksheet name='Senator Map'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='trades_senators_joined_final' name='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='sqlproxy.0i7jigh0heamry10gnb5h0axg8a5'>
+            <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[Party-State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+            <column aggregation='Count' datatype='string' default-type='nominal' layered='true' name='[State]' pivot='key' role='dimension' semantic-role='[State].[Name]' type='nominal' user-datatype='string' visual-totals='Default' />
+            <column-instance column='[Party-State]' derivation='Count' name='[cnt:Party-State:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[Longitude (generated)]' field-type='quantitative' max='34214083.32699126' min='24447217.762897063' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[Latitude (generated)]' field-type='quantitative' max='8231413.8181345323' min='2650347.5320161907' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:Party-State:qk]' />
+              <text column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:State:nk]' />
+              <lod column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:State:nk]' />
+              <geometry column='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[Latitude (generated)]</rows>
+        <cols>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{007890C6-BEF3-4278-8981-15FBDD597A42}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Senator Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:Party-State:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:Party-State:qk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[cnt:senator:qk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:State:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:senator:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool='1' />
+      </viewpoint>
+      <simple-id uuid='{475ABF55-A577-4F11-8985-89DB4D2D3899}' />
+    </window>
+    <window class='worksheet' name='Senator Bar'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Senator:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:senator:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:transaction_date:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[qr:transaction_date 1:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1A9B2D26-417B-4531-8FEF-E3B898AC6A34}' />
+    </window>
+    <window class='worksheet' name='Pie Chart'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:Industry:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:senator:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[none:transaction_date:nk]</field>
+            <field>[sqlproxy.0i7jigh0heamry10gnb5h0axg8a5].[qr:transaction_date 1:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{64839FE9-F762-4AFA-B5D2-C02FFE6A4426}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Pie Chart' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAc3klEQVR4nO3da2xc553f8e9zzpkzdw5JkRKpKynqYktyZDvr+zqO46ybbrrbboN9UXSB
+      Au32RbvoBfuyb5p9VRQott0WaIoCBYp2u10E2SSbZAsnaZy1kzhxEsmyrRt1I0WJlDgzvMwM
+      Z+bcn744nCEpDmWHkmy55/8BCInPORzKxvmd5/k/z7korbVGiIQyPu5/gBAfJwmASDQJgEg0
+      CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmA
+      SDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0
+      CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmASDQJgEg0CYBINAmA
+      SDQJgEg0CYBINAmASDQJgEg0CYBINOvj/gcI8SBEYUQQ+FS9JWpLDSYq0wRzDmd1xOiuITID
+      v8A735IAiP8/hGFIzVliun2FGytTmK+Du9jmwos3mD1f4o/Nm7TPRMwN9GEdPsSI8R7Nm44E
+      QHxy6TAkWGxwfvoiywsLLBgVpnZdAwVDxhCl5RIZO6QamhhFk9B3yZomXrA69tdaAiA+WXQU
+      0V6uYpdd9EID/JDl+jyeDsipHAqFRuMOuCitSDdsolSEm04RuV4cAD8CBRGRBEB8MujAo377
+      JovTl3DrS4zYB8hbRQCGUwVmvWVMbZJ1s7QyLdxBF40m1UiRy4RULZtMFJA1TeoBpJRCK5kF
+      Eg85HTh473+N5p9+icrPv41bXwKgES6itQZgKFXo7l9sx6Hwih7a1Ng1m2wmZD4wUSlNxjDx
+      At3dX3oA8VDSkaZ6eYrMW/8Slq8BUAzeYmn0b4NSNMMGoQ6wVIp+M4utTDwdkm8XoH8eDHD7
+      Xey6TW6HQ7lpMG5DVin8QGMo8NHSA4iHT6NS4+d/9te89T9+zM1bfd32bOMCpr+8tl8Y/10p
+      xY7VXiDn5jB0fFi7A263Byj7JmbOJBWGq0WwIlQSAPEQ8cOQb54+zQ++8h1uX7gBwHTreYLI
+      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
+      5vw7Lnn7Cdh6VbnXAlhH5xolqQHEQ0GZBjs//2ny46PMfeNH5MdOYWa3rg20hnN3Gf7AVvcA
+      xGQaVDyU8hO7mfgXX2LHi58HI7vlfrPBMItR35bb4wJ46/uPFRIA8ZAyUhbpXa9SePSPsAae
+      gR4Xz2218tvRXn0LzFbkalDx0DPsQbIHfp/8I/+a1OBzsHrQNqM0097oXX+27W2+A2y9ThEs
+      NYB4qCmlMDO7yez/h6RHfgu3/D2u3Foi+IBD924FMNC9BVMCID4RlFKo9E6y+36PZ0YDBqtl
+      3r81y8zyImGPt8i37lIAw9r7ISUA4hPHtiyOj+zm2K5RWp7Hpeo8UwtVZmvLrHguYeTjBst3
+      /YzOfcgSAPGJpZQin07zxJ79PLFnP0EUsthqcbV6gx3Zl7hVn6OyMk/dqW16+G5nJVhpve2X
+      2AvxUNNa40c+jt/mdv0WDbeO4zu0/Ra2tYP+7KMSAJFsMg0qEk0CIBJNAiASTQIgEk0CIBJN
+      AiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIg
+      Ek0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJN
+      AiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBJNAiASTQIgEk0CIBLt/wEYPK1P
+      fVZ7kwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Senator Bar' width='192'>
+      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
+      +ACCC83/D1cUlR6OWDeAAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Senator Map' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
