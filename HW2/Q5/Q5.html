@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<head>
+    <!-- add title -->
+    <title>Choropleth Map of Wildlife Trafficking Incidents</title>
+    <!-- import required libraries here -->
+    <script type="text/javascript" src="../lib/d3.v5.min.js"></script>
+	<script type="text/javascript" src="../lib/d3-dsv.min.js"></script>
+	<script type="text/javascript" src="../lib/d3-geo-projection.v2.min.js"></script>
+	<script type="text/javascript" src="../lib/d3-tip.min.js"></script>
+	<script type="text/javascript" src="../lib/topojson.v2.min.js"></script>
+	<script type="text/javascript" src="../lib/d3-legend.min.js"></script>
+    <style>
+        /* define CSS rules here */
+        div.tooltip {
+            position: absolute;
+            text-align: center;
+            width: 175px;
+            height: 70px;
+            padding: 5px;
+            font: 10px;
+            background-color: LightCoral;
+            border: 0px;
+            border-radius: 5px;
+            pointer-events: none;
+            opacity: 0;
+        }
+    </style>
+
+    <title></title>
+</head>
+
+
+<body>
+    <!-- Add heading for the visualization -->
+    <h1>Number of Wildlife Trafficking Events Around World</h1>
+    <!-- Create dropdown element here. Options should be added after reading in wildlife_trafficking file, they should not be created here.-->
+    <select id="yearDropdown"></select>
+    <div id="choropleth"></div>
+
+    <script>
+    
+        // enter code to define margin and dimensions for svg
+        var margin = 75;
+        var width = 960 - margin * 2;
+        var height = 500 - margin * 2;
+        // enter code to create svg
+        var svg = d3.select("#choropleth").append("svg")
+            .attr("width", width + margin * 2)
+            .attr("height", height + margin * 2);
+        var countries = svg.append("g")
+            .attr("id", "countries");
+        var legend = svg.append("g")
+            .attr("id", "legend");
+
+        // enter code to create color scale
+       var colors = ["#a6bddb", "#3690c0", "#0570b0", "#023858"];
+       var color = d3.scaleQuantile().range(colors);
+        
+        // enter code to define tooltip
+        var tooltip = d3.select("#choropleth").append("div")
+            .attr("id", "tooltip")
+            .attr("class", "tooltip");
+        // enter code to define projection and path required for Choropleth
+        // For grading, set the name of functions for projection and path as "projection" and "path"
+        var projection = d3.geoNaturalEarth().translate([width/2, height/1.5])
+        var path = d3.geoPath().projection(projection)
+
+
+        // define any other global variables 
+
+        Promise.all([
+            // enter code to read files
+            d3.json("world_countries.json"),
+            d3.csv("wildlife_trafficking.csv")
+        ]).then(
+            // enter code to call ready() with required arguments
+            function (files) {
+            console.log(files);
+            var trafficking_incidents = files[1];
+            var world_map = files[0];
+            for (var j = 0; j < world_map.features.length; j++) {
+                world_map.features[j].properties.incident_list = [];
+                world_map.features[j].properties.years_list = [];
+                world_map.features[j].properties.fine_list = [];
+                world_map.features[j].properties.imprison_list = [];
+        }
+            for (var i = 0; i < trafficking_incidents.length; i++) {
+                var inc_country = trafficking_incidents[i]["Country of Incident"];
+                var inc_value = parseFloat(trafficking_incidents[i]["Number_of_Incidents"]);
+                var inc_fine = parseFloat(trafficking_incidents[i]["Average_Fine"]);
+                var inc_imprison = parseFloat(trafficking_incidents[i]["Average_Imprisonment"]);
+                
+                for (var j = 0; j < world_map.features.length; j++) {
+                    var world_country = world_map.features[j].properties.name;
+                    if (inc_country == world_country) {
+                        world_map.features[j].properties.incident_list.push(inc_value);
+                        world_map.features[j].properties.years_list.push(trafficking_incidents[i].Year);
+                        world_map.features[j].properties.fine_list.push(inc_fine);
+                        world_map.features[j].properties.imprison_list.push(inc_imprison);
+                        break;
+                }
+            }
+        }
+        
+        ready(null, world_map, trafficking_incidents);
+        });
+        
+        
+        
+        // this function should be called once the data from files have been read
+        // world: topojson from world_countries.json
+        // traffickingData: data from wildlife_trafficking.csv
+        
+        function ready(error, world, traffickingData) {
+            // enter code to extract required fields from traffickingData
+            var years = d3.map(traffickingData, function (d) { return d.Year; }).keys().sort(d3.ascending);
+        // enter code to append the years to the dropdown
+            d3.select("#yearDropdown")
+                .selectAll("option")
+                .data(years)
+                .enter()
+                .append("option")
+                .text(function (d) { return d; })
+                .attr("inc_count", function (d) { return d; }); 
+            // event listener for the dropdown. Update choropleth and legend when selection changes. Call createMapAndLegend() with required arguments.
+            d3.select("#yearDropdown").on("change", function () {
+            var selectedYear = d3.select(this).property("inc_count");
+            createMapAndLegend(world, traffickingData, selectedYear);
+        });
+            // create Choropleth with default option. Call createMapAndLegend() with required arguments. 
+        var chosen_year = [];
+        for (var j = 0; j < world.features.length; j++) {
+            var yr = world.features[j].properties.years_list;
+            var inc_count = world.features[j].properties.incident_list;
+            
+        }
+        color.domain(chosen_year.sort(d3.ascending));
+        countries.selectAll("path")
+            .data(world.features)
+            .enter()
+            .append("path")
+            .attr("d", path)
+            .attr("fill", function (d) {
+                if (d.properties.years_list.includes(chosen_year)) {
+                    var inc_count = 0;
+                    for (var i = 0; i < d.properties.years_list.length; i++) {
+                        if (d.properties.years_list[i] == chosen_year) {
+                            inc_count = d.properties.incident_list[i];
+                            break;
+                        }
+                    }
+                    return color(inc_count);
+                } else {
+                    return "grey";
+                }
+        })
+            .attr("stroke", "black")
+            .attr("stroke-width", "0.5")
+            .on("mouseover", function (d) {
+                
+                var country_name = d.properties.name;
+                var trf_incidents = "N/A";
+                var fine = "N/A";
+                var prisonTime = "N/A";
+                if (d.properties.years_list.includes(years)) {
+                    for (var i = 0; i < d.properties.years_list.length; i++) {
+                        if (d.properties.years_list[i] == years) {
+                            trf_incidents = d.properties.inc_value[i];
+                            fine = d.properties.fine_list[i];
+                            prisonTime = d.properties.imprison_list[i];
+                            break;
+                        }
+                    }
+                }
+                tooltip.transition().duration(200).style("opacity", .9);
+                tooltip.html(
+                    "Country: " + country_name + "<br/>" +
+                    "Year: " + years + "<br/>" +
+                    "Number of Incidents: " + trf_incidents + "<br/>" +
+                    "Average Fine (USD): " + fine + "<br/>" +
+                    "Average Imprisonment (Years): " + prisonTime
+                ).style("left", (d3.event.pageX) + "px")
+                    .style("top", (d3.event.pageY + 30) + "px");
+            })
+            .on("mouseout", function () {
+                tooltip.transition().duration(500).style("opacity", 0);
+            });
+        for (var i = 0; i < colors.length; i++) {
+            legend.append("rect")
+                .attr('x', 700)
+                .attr('y', 20 + 20 * i)
+                .attr('height', 15)
+                .attr('width', 15)
+                .attr("fill", colors[i]);
+        }
+        legend.append("text")
+            .attr("class", "quant1")
+            .attr("x", 725)
+            .attr("y", 30)
+            .attr("text-anchor", "start")
+            .style("font-size", "12px")
+            .style("stroke-width", 1)
+            .style("fill", "black")
+            .text(d3.min(chosen_year) + "-" + color.quantiles()[0]);
+        legend.append("text")
+            .attr("class", "quant2")
+            .attr("x", 725)
+            .attr("y", 50)
+            .attr("text-anchor", "start")
+            .style("font-size", "12px")
+            .style("stroke-width", 1)
+            .style("fill", "black")
+            .text(color.quantiles()[0] + "-" + color.quantiles()[1]);
+        legend.append("text")
+            .attr("class", "quant3")
+            .attr("x", 725)
+            .attr("y", 70)
+            .attr("text-anchor", "start")
+            .style("font-size", "12px")
+            .style("stroke-width", 1)
+            .style("fill", "black")
+            .text(color.quantiles()[1] + "-" + color.quantiles()[2]);
+        legend.append("text")
+            .attr("class", "quant4")
+            .attr("x", 725)
+            .attr("y", 90)
+            .attr("text-anchor", "start")
+            .style("font-size", "12px")
+            .style("stroke-width", 1)
+            .style("fill", "black")
+            .text(color.quantiles()[2] + "-" + d3.max(chosen_year));
+        }
+
+        // this function should create a Choropleth and legend using the world and traffickingData arguments for a selectedYear
+        // also use this function to update Choropleth and legend when a different year is selected from the dropdown
+        function createMapAndLegend(world, traffickingData, selectedYear){ 
+        // create map
+        var chosen_year = [];
+        for (var j = 0; j < world.features.length; j++) {
+            var yr = world.features[j].properties.years_list;
+            var inc_count = world.features[j].properties.incident_list;
+            if (yr.includes(selectedYear)) {
+                for (var i = 0; i < yr.length; i++) {
+                    if (yr[i] == selectedYear) {
+                        chosen_year.push(inc_count[i]);
+                        break;
+                    }
+                }
+            }
+        }
+        color.domain(chosen_year.sort(d3.ascending));
+        countries.selectAll("path")
+            .attr("fill", function (d) {
+                if (d.properties.years_list.includes(selectedYear)) {
+                    var inc_count = 0;
+                    for (var i = 0; i < d.properties.years_list.length; i++) {
+                        if (d.properties.years_list[i] == selectedYear) {
+                            inc_count = d.properties.incident_list[i];
+                            break;
+                        }
+                    }
+                    return color(inc_count);
+                } else {
+                    return "grey";
+                }
+            })
+            .attr("stroke", "black")
+            .attr("stroke-width", "0.5")
+            .on("mouseover", function (d) {
+                
+                var country_name = d.properties.name;
+                var trf_incidents = "N/A";
+                var fine = "N/A";
+                var prisonTime = "N/A";
+                if (d.properties.years_list.includes(years)) {
+                    for (var i = 0; i < d.properties.years_list.length; i++) {
+                        if (d.properties.years_list[i] == years) {
+                            trf_incidents = d.properties.incident_list[i];
+                            fine = d.properties.fine_list[i];
+                            prisonTime = d.properties.imprison_list[i];
+                            break;
+                        }
+                    }
+                }
+                tooltip.transition().duration(200).style("opacity", .9);
+                tooltip.html(
+                    "Country: " + country_name + "<br/>" +
+                    "Year: " + years + "<br/>" +
+                    "Number of Incidents: " + trf_incidents + "<br/>" +
+                    "Average Fine (USD): " + fine + "<br/>" +
+                    "Average Imprisonment (Years): " + prisonTime
+                ).style("left", (d3.event.pageX) + "px")
+                    .style("top", (d3.event.pageY + 30) + "px");
+            })
+            .on("mouseout", function () {
+                tooltip.transition().duration(500).style("opacity", 0);
+            });
+        legend.selectAll(".quant1").text(d3.min(chosen_year) + "-" + color.quantiles()[0]);
+        legend.selectAll(".quant2").text(color.quantiles()[0] + "-" + color.quantiles()[1]);
+        legend.selectAll(".quant3").text(color.quantiles()[1] + "-" + color.quantiles()[2]);
+        legend.selectAll(".quant4").text(color.quantiles()[2] + "-" + d3.max(chosen_year));    
+            
+        }
+    </script>
+
+</body>
+
+</html>

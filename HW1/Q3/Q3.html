@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- cse6242 -->
+
+<!-- run: http-server & -->
+
+<head>
+  <style>    
+    /* Define css rules here */
+  </style>
+<title>wildlife trafficking incidents per species (2015 to 2023)</title>
+</head>
+
+<body>
+
+  <script src="lib/d3/d3.min.js"></script>
+  <script src="lib/d3-dsv/d3-dsv.min.js"></script>
+  <script src="lib/d3-fetch/d3-fetch.min.js"></script>
+
+
+  <script>
+    // define the dimensions and margins for the graph
+    var margin = { top: 40, right: 30, bottom: 50, left: 120 },
+        width = 900 - margin.left - margin.right,
+        height = 500 - margin.top - margin.bottom;
+
+    // create scales x & y for X and Y axis and set their ranges
+    var x
+    var y
+
+
+    // append svg element to the body of the page
+    var svg = d3.select("body").append("svg")
+	   	// set the id, dimensions and position of the svg element
+        .attr("width", width + margin.left + margin.right)
+        .attr("height", height + margin.top + margin.bottom) 	
+	    .append("g")
+	    .attr("id", "container")
+      .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+    // Get the data and filter for top 5 most trafficked species
+	  var pathToCsv = "q3.csv";		// path to csv
+	
+    d3.dsv(",", pathToCsv, function (d) {
+      return {
+        // format data attributes if required
+        species: d.species,
+        count: +d.count,
+      }
+    }).then(function (data) {
+      console.log(data); // you should see the data in your browser's developer tools console 
+      data = data.sort((a, b) => d3.descending(a.count, b.count)).slice(0, 5);
+
+      
+      /* Create bar plot using data from csv */
+      
+      // set the domains of X and Y scales based on data
+      var x = d3.scaleLinear()
+        .domain([0, d3.max(data, d => d.count)])
+        .range([0, width]);
+
+      var y = d3.scaleBand()
+        .domain(data.map(d => d.species))
+        .range([0, height])
+        .padding(0.1);
+
+      var color = d3.scaleOrdinal()
+        .domain(data.map(d => d.species))
+        .range(["#4E79A7","#F28E2B","#E15759","#76B7B2","#59A14F"]);
+
+        // Add bars to svg - create new elements based on your data
+      svg.append("g")
+        .attr("id", "bars")
+        .selectAll(".bar")
+        .data(data)
+        .enter().append("rect")
+        .attr("class", "bar")
+        .attr("y", d => y(d.species))
+        .attr("height", y.bandwidth()) 
+        .attr("x", 0)
+        .attr("width", d => x(d.count)) 
+        .attr("fill", d => color(d.species));
+
+
+      // Add the X Axis
+     svg.append("g")
+        .attr("id", "x_axis")
+        .attr("transform", "translate(0," + height + ")")
+        .call(d3.axisBottom(x).ticks(Math.ceil(d3.max(data, d => d.count) / 500)).tickFormat(d3.format("d")));
+      
+
+      // Add the text label for X Axis
+      svg.append("text")
+        .attr("id", "x_axis_label")
+        .attr("x", width / 2)
+        .attr("y", height + margin.bottom - 10)
+        .style("text-anchor", "middle")
+        .text("Count");
+
+      // Add the Y Axis
+      svg.append("g").attr("id", "y_axis").call(d3.axisLeft(y));
+
+      // Add the text label for Y axis
+      svg.append("text")
+        .attr("id", "y_axis_label")
+        .attr("transform", "rotate(-90)")
+        .attr("x", -height / 2)
+        .attr("y", -margin.left + 20)
+        .style("text-anchor", "middle")
+        .text("Species");
+
+      // Add GT username
+      svg.append("text")
+        .attr("id", "credit")
+        .attr("x", width)
+        .attr("y", height + margin.bottom - 10)
+        .style("text-anchor", "end")
+        .text("zumar3");
+
+      // Add Title
+      svg.append("text")
+        .attr("id", "title")
+        .attr("x", (width / 2))
+        .attr("y", 0 - (margin.top / 2))
+        .attr("text-anchor", "middle")
+        .text("Wildlife Trafficking Incidents per Species (2015 to 2023)");
+
+
+    }).catch(function (error) {
+      console.log(error);
+    });
+
+  </script>
+</body>
